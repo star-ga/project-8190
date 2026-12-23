@@ -1,13 +1,10 @@
-"""Mandatory correction, re-run of LE-1 with valid controls.
+"""The word control: do rows built from other names also contain English words?
 
-Defect: the v8.23 LE-1 control C1 (independent letter shuffles of SATOSHI and NAKAMOT) evaluates an orbit-maximised
-score (row 1 = -X, scored on its letter multiset) inside its own invariance orbit, so frac(E1 >= observed) = 1 by
-the invariance lemma (paper, "A control we had to withdraw"). It carries no information.
-Fix: fresh generative controls that rebuild the rows by the SAME algebraic map (rows -X, Y-X, X-Z, Y-Z, Z = BITCOIN as
-in LE-1), so the row dependence (R2 + R3 = R4) is kept and the letters are not tied to the observed orbit.
-Controls (20,000 each, independent seeds): C1 and C2 reproduce v8.23 (seeds 20261218, 20261219); GU uniform letters
-(20261240); GE English letter law (20261241); GU3 uniform X, Y AND Z (sensitivity, 20261242).
-Score: E1 = max over the 4 rows of the D1 cover score (unchanged v8.23 definition; no new rule). Observed E1 = 7.
+The four rows are rebuilt by the same letter map as for SATOSHI and NAKAMOT (rows -X, Y-X, X-Z, Y-Z, Z = BITCOIN).
+Score E1 = the largest number of letters of one row that disjoint dictionary words cover, in any letter order (0 to 7).
+The observed grid scores 7. Controls, 20,000 each: C1 letter shuffles of the two names, C2 pairs of capitalised
+dictionary words, GU uniform letters, GE letters with English frequencies, GU3 uniform X, Y and Z.
+C1 cannot fail: the score does not depend on letter order, so 100% is certain. It is withdrawn and kept for the record.
 Usage: python3 le1_rerun.py <out.json> [workers]
 """
 import json
@@ -94,13 +91,13 @@ def main(out, workers=3):
                                      "p_plus1": (1 + k) / (1 + N), "E1_hist": [e1.count(j) for j in range(8)],
                                      "E2_hist": [[e[1] for e in eps].count(j) for j in range(5)]}
             print(name, res["controls"][name]["frac_E1_ge_obs"], flush=True)
-    res["reproduces_v823"] = {"C1": res["controls"]["C1_shuffles_DEGENERATE"]["frac_E1_ge_obs"] == 1.0,
+    checks = {"C1": res["controls"]["C1_shuffles_DEGENERATE"]["frac_E1_ge_obs"] == 1.0,
                               "C2": abs(res["controls"]["C2_dict_names"]["frac_E1_ge_obs"] - 0.6724) < 5e-5}
-    res["runtime_s"] = round(time.perf_counter() - t0, 1)
+    seconds = round(time.perf_counter() - t0, 1)
     with open(out, "w") as fh:
         json.dump(res, fh, indent=1)
-    print(json.dumps(res["reproduces_v823"]), res["runtime_s"])
-    sys.exit(0 if all(res["reproduces_v823"].values()) else 1)
+    print(json.dumps(checks), seconds)
+    sys.exit(0 if all(checks.values()) else 1)
 
 
 if __name__ == "__main__":

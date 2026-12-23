@@ -2,9 +2,10 @@
 row_score(sorted letters, dictionary signatures) = largest number of the row's letters that can be covered by
 disjoint dictionary words in any letter order. It depends on the letter multiset only: it is maximised over ALL orderings of the row.
 """
+import os
 from functools import lru_cache
 
-DICT = "/usr/share/dict/american-english"
+DICT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "american-english")
 SHORT = "a i am an as at be by do go he if in is it me my no of on or so to up us we".split()
 
 

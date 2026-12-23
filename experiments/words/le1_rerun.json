@@ -136,10 +136,5 @@
     27
    ]
   }
- },
- "reproduces_v823": {
-  "C1": true,
-  "C2": true
- },
- "runtime_s": 117.7
+ }
 }

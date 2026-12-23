@@ -1,4 +1,4 @@
-"""v8.26.1 (statistics MAJOR-3, methodology M1): what the frozen 2011 holdout could detect.
+"""What the frozen 2011 holdout could detect.
 
 The frozen rule is unchanged: p_rank = (1 + #{C_j >= T}) / (n + 1), reject at 0.01. This script reads the
 10,000 control counts of the primary endpoint and reports:
@@ -7,7 +7,7 @@ The frozen rule is unchanged: p_rank = (1 + #{C_j >= T}) / (n + 1), reject at 0.
 - power under two stated excess models, each applied to a control count C drawn from the 10,000 controls as a
   stand-in for the count the target would have without excess: multiplicative (T = lambda * C) and additive
   (T = C + delta). Power = share of controls j with p_rank(model value) <= 0.01. The models are assumptions.
-Usage: python3 -I scripts/holdout_power.py results/holdout_2011_v822controls.json <out.json>
+Usage: python3 holdout_power.py holdout_2011_v822controls.json <out.json>
 """
 import json
 import sys
@@ -33,7 +33,7 @@ def main(src, out):
 
     def power(vals):
         return float(np.mean(prank(np.asarray(vals)) <= ALPHA))
-    res = {"source": src, "T": T, "p_rank": pri["p_rank"], "controls": n, "control_median": med,
+    res = {"T": T, "p_rank": pri["p_rank"], "controls": n, "control_median": med,
            "share_controls_below_T": float((C < T).mean()), "share_controls_le_T": float((C <= T).mean()),
            "min_T_rejected_alpha0.01": crit[0.01], "min_T_rejected_alpha0.05": crit[0.05],
            "min_T_rejected_alpha0.01_over_median": crit[0.01] / med,

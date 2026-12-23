@@ -1,0 +1,32 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1140 366' width='1140' height='366' role='img' aria-label='Histogram of the word control: 13,448 of 20,000 random names reach 7 of 7 letters'>
+<title>Histogram of the word control: 13,448 of 20,000 random names reach 7 of 7 letters</title>
+<rect x='0' y='0' width='1140' height='366' rx='10' fill='#faf5ea'/>
+<text x='60' y='46' font-family='Helvetica, Arial, sans-serif' font-size='21' fill='#2b2620' text-anchor='start' font-weight='700'>67% of random dictionary names also “speak”</text>
+<text x='60' y='72' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#6b6252' text-anchor='start' font-weight='400'>20,000 name pairs, same letter map. Largest number of letters of one row that English words cover.</text>
+<line x1='110' y1='300' x2='1080' y2='300' stroke='#ddd1b8' stroke-width='1'/>
+<text x='100' y='305' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#6b6252' text-anchor='end' font-weight='400'>0</text>
+<line x1='110' y1='232.143' x2='1080' y2='232.143' stroke='#ddd1b8' stroke-width='1'/>
+<text x='100' y='237.143' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#6b6252' text-anchor='end' font-weight='400'>5,000</text>
+<line x1='110' y1='164.286' x2='1080' y2='164.286' stroke='#ddd1b8' stroke-width='1'/>
+<text x='100' y='169.286' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#6b6252' text-anchor='end' font-weight='400'>10,000</text>
+<path d='M158 300V300Q158 299 159 299H181Q182 299 182 300V300Z' fill='#b9ad95'/>
+<text x='170' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>0</text>
+<path d='M278 300V300Q278 299 279 299H301Q302 299 302 300V300Z' fill='#b9ad95'/>
+<text x='290' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>1</text>
+<path d='M398 300V300Q398 299 399 299H421Q422 299 422 300V300Z' fill='#b9ad95'/>
+<text x='410' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>2</text>
+<path d='M518 300V300Q518 299 519 299H541Q542 299 542 300V300Z' fill='#b9ad95'/>
+<text x='530' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>3</text>
+<path d='M638 300V296.889Q638 292.889 642 292.889H658Q662 292.889 662 296.889V300Z' fill='#b9ad95'/>
+<text x='650' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>4</text>
+<path d='M758 300V290.184Q758 286.184 762 286.184H778Q782 286.184 782 290.184V300Z' fill='#b9ad95'/>
+<text x='770' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>5</text>
+<text x='770' y='277.184' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>1,018</text>
+<path d='M878 300V236.93Q878 232.93 882 232.93H898Q902 232.93 902 236.93V300Z' fill='#b9ad95'/>
+<text x='890' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>6</text>
+<text x='890' y='223.93' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>4,942</text>
+<path d='M998 300V121.491Q998 117.491 1002 117.491H1018Q1022 117.491 1022 121.491V300Z' fill='#c2491d'/>
+<text x='1010' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>7</text>
+<text x='1010' y='108.491' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='700'>13,448</text>
+<text x='590' y='346' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#6b6252' text-anchor='middle' font-weight='400'>letters covered (the grid of SATOSHI and NAKAMOTO scores 7, the maximum)</text>
+</svg>

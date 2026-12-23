@@ -4,21 +4,18 @@ Reads the 2009-2010 enriched-transaction files and recomputes:
   - the byte positions of 23 EC EB / EB EC 23 in the two target transactions,
   - ancestor counts, shared ancestors, the nearest common ancestor by combined distance,
   - the downstream meeting point of B and the block-170 payment output.
-The archives hold the FairOnChain files (see README.md) in the folders 2009/ and 2010/.
-Usage: python3 ancestry_check.py <folder with the four archives> <out.json>
+Reads the folders 2009/ and 2010/ of the chain files (data/fetch_chain.py).
+Usage: python3 ancestry_check.py <raw folder> <out.json>
 """
 from __future__ import annotations
 
-import io
+import glob
 import json
 import lzma
 import os
 import sys
-import zipfile
 from collections import deque
 
-ZIPS = ["SATOSHI_2009_part01.zip", "SATOSHI_2010_01-06_part01.zip", "SATOSHI_2010_07-12_part01.zip",
-        "SATOSHI_2010_12_part01.zip"]
 A_TX = "e5d2ec9b70f333b85127702b4c337aaecd9e422e6e22d072ea261e5df0e14a5a"
 B_TX = "180fa54461f71b306df4631f36b48adce21f18fb83cfc74bedf2e12b42db829f"
 F_TX = "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16"
@@ -36,28 +33,28 @@ def byte_hits(hexs: str) -> list[tuple[str, int]]:
     return out
 
 
-def load(arch: str) -> tuple[dict, dict]:
+def load(raw: str) -> tuple[dict, dict]:
     txs: dict = {}  # (height, index) -> record (slim)
-    for zn in ZIPS:
-        with zipfile.ZipFile(os.path.join(arch, zn)) as z:
-            for name in z.namelist():
-                if "enriched_transactions" not in name or not name.startswith(("2009/", "2010/")):
+    files = [f for y in ("2009", "2010")
+             for f in sorted(glob.glob(os.path.join(raw, y, "**", "enriched_transactions_*.json.xz"), recursive=True))]
+    if not files:
+        sys.exit(f"no chain files of 2009 and 2010 under {raw}")
+    for path in files:
+        with lzma.open(path, "rb") as fh:
+            for line in fh:
+                d = json.loads(line)
+                key = (d["block_number"], d["index"])
+                if key in txs:
                     continue
-                raw = lzma.decompress(z.read(name))
-                for line in io.BytesIO(raw):
-                    d = json.loads(line)
-                    key = (d["block_number"], d["index"])
-                    if key in txs:
-                        continue
-                    txs[key] = {"hash": d["hash"], "h": d["block_number"], "ts": d["block_timestamp"],
-                                "parents": [(i["spent_transaction_hash"], i["spent_output_index"])
-                                            for i in d["inputs"] if i.get("spent_transaction_hash")],
-                                # scripts kept only for the two targets (memory)
-                                "in_scripts": [i.get("script_hex") or "" for i in d["inputs"]]
-                                if d["hash"] in (A_TX, B_TX) else [],
-                                "out_scripts": [o.get("script_hex") or "" for o in d["outputs"]]
-                                if d["hash"] in (A_TX, B_TX) else [],
-                                "nout": len(d["outputs"])}
+                txs[key] = {"hash": d["hash"], "h": d["block_number"], "ts": d["block_timestamp"],
+                            "parents": [(i["spent_transaction_hash"], i["spent_output_index"])
+                                        for i in d["inputs"] if i.get("spent_transaction_hash")],
+                            # scripts kept only for the two targets (memory)
+                            "in_scripts": [i.get("script_hex") or "" for i in d["inputs"]]
+                            if d["hash"] in (A_TX, B_TX) else [],
+                            "out_scripts": [o.get("script_hex") or "" for o in d["outputs"]]
+                            if d["hash"] in (A_TX, B_TX) else [],
+                            "nout": len(d["outputs"])}
     occ: dict = {}
     for key, t in txs.items():
         occ.setdefault(t["hash"], []).append(key)
@@ -103,8 +100,8 @@ def bfs(start_keys, nbrs: dict) -> dict:
     return dist
 
 
-def main(arch: str, out_path: str) -> None:
-    txs, occ = load(arch)
+def main(raw: str, out_path: str) -> None:
+    txs, occ = load(raw)
     parents, children, out_children, unresolved = build(txs, occ)
     a, b, f = occ[A_TX][-1], occ[B_TX][-1], occ[F_TX][-1]
     res = {"tx_records": len(txs), "distinct_txids": len(occ), "unresolved_parent_refs": unresolved,

@@ -1,0 +1,41 @@
+{
+ "rows_total": 515,
+ "validity_rows_dropped": 324,
+ "hypothesis_rows": 191,
+ "clone_groups": 20,
+ "rows_in_clone_groups": 64,
+ "families": {
+  "F_primary": {
+   "n": 24,
+   "holm_lt_0.05_count": 2,
+   "bh_lt_0.05_count": 3,
+   "holm_lt_0.05": [
+    "G2 rewire frozen anc_B",
+    "G2 rewire frozen shared_AB"
+   ],
+   "min_p": 0.00019998000199980003,
+   "holm_floor_n_times_min_p": 0.0047995200479952005
+  },
+  "F_collapsed": {
+   "n": 147,
+   "holm_lt_0.05_count": 1,
+   "bh_lt_0.05_count": 1,
+   "holm_lt_0.05": [
+    "G2 rewire frozen shared_AB"
+   ],
+   "min_p": 0.00019998000199980003,
+   "holm_floor_n_times_min_p": 0.029397060293970604
+  },
+  "F_primary_two_looks": {
+   "n": 24,
+   "holm_lt_0.05_count": 1,
+   "bh_lt_0.05_count": 3,
+   "holm_lt_0.05": [
+    "G2 rewire frozen shared_AB"
+   ],
+   "min_p": 0.00039996000399960006,
+   "holm_floor_n_times_min_p": 0.009599040095990401
+  }
+ },
+ "mc_p_floor_two_sided": 0.00019998000199980003
+}

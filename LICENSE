@@ -12,4 +12,5 @@ STARGA, INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM IT
 
 Third-party material keeps its own licence, and the terms above do not restrict it:
 bitcoin/v0.1.0/ is MIT/X11 (bitcoin/v0.1.0/license.txt). Data derived from the FairOnChain
-files is CC BY-SA 4.0 (experiments/README.md).
+files is CC BY-SA 4.0 (experiments/README.md). experiments/words/american-english has the
+SCOWL licence (experiments/words/american-english.LICENSE.txt).

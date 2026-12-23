@@ -1,50 +1,54 @@
 # Experiments
 
-Scripts and stored results behind printed numbers of the paper. Run the commands from this folder.
-Needs Python 3.10 or later. `words/`, `chain/`, `calibration/` and `arithmetic/` use the standard library only. `holdout/` and
-`rewiring/` need NumPy. `names/iam_paths.py` needs `names==0.3.0`.
+Run them from the top folder with `python3 reproduce.py`, or one by one from this folder. `reproduce.py --only NAME` runs one row.
+Each stored result was written by the script in the same row.
 
-| Folder | Question | Command | Stored result |
+## Quick: no download
+
+| Name | Question | Script | Stored result |
 |---|---|---|---|
-| `arithmetic/` | Clock rule, own-remainder check, 105 word pairs | `python3 arithmetic/clock_and_word_pairs.py` | `clock_and_word_pairs.json` |
-| `grid/` | 5,040 column orders, 9,368 and 1,275,624 paths | `python3 grid/grid_counts.py` | `grid_counts.json` |
-| `names/` | How many other names pass the name rule | `python3 names/name_rule_rates.py C1.json C2.json` | `name_rule_rates.json` |
-| `names/` | Paths that read I AM + initial + surname | `python3 names/iam_paths.py C2.json out.json` | `iam_paths_C1.json`, `iam_paths_C2.json` |
-| `words/` | Word control on 20,000 dictionary name pairs (67.24%) | `python3 words/le1_rerun.py out.json` | `le1_rerun.json` |
-| `chain/` | Nine byte forms of 2,354,411 in every block | `python3 chain/scan9.py run --raw RAW --out OUT` | `scan9_2009_2011.json` |
-| `chain/` | Expected hits under uniform bytes | `python3 chain/scan9_expectation.py chain/scan9_2009_2011.json out.json` | `scan9_expectation_v8261.json` |
-| `chain/` | Ancestry of the two 2010 transactions | `python3 chain/ancestry_check.py ARCHIVES out.json` | `../results/item4_chain.json` |
-| `holdout/` | 2011 holdout against 10,000 random patterns | see below | `holdout_2011_v822controls.json` |
-| `holdout/` | What excess the holdout could detect | `python3 holdout/holdout_power.py holdout/holdout_2011_v822controls.json out.json` | `holdout_power_v8261.json` |
-| `rewiring/` | Rewired graphs on A, B and matched real transactions | see below | `rewire_matched_controls.json` |
-| `calibration/` | When a plain shuffle gives wrong error rates | `python3 stress.py` (in the folder) | `stress.json` |
+| `letters` | Letter arithmetic of the grid | `../lib8190.py` | self-check |
+| `genesis` | Genesis block rebuilt from the constants of Bitcoin v0.1.0 | `../bitcoin/genesis.py` | `../bitcoin/genesis.json` |
+| `clock` | Clock rule, its built-in answer, 105 word pairs | `arithmetic/clock_and_word_pairs.py` | `clock_and_word_pairs.json` |
+| `grid` | 5,040 column orders, 9,368 and 1,275,624 paths | `grid/grid_counts.py` | `grid_counts.json` |
+| `bytes` | The exact bytes of the two matches of 2010 | `chain/byte_map.py` | `byte_map.json` |
+| `names` | How many other names pass the name rule | `names/name_rule_rates.py` | `name_rule_rates.json` |
+| `census` | "I AM + initial + surname" in 3,000 made-up names (not in the paper) | `names/census_twin.py` | `census_twin.json` |
+| `words` | English words in rows from 20,000 other names (67.24%) | `words/le1_rerun.py` | `le1_rerun.json` |
+| `expect` | Pattern hits expected by chance | `chain/scan9_expectation.py` | `scan9_expectation_v8261.json` |
+| `power` | What excess the 2011 holdout could detect | `holdout/holdout_power.py` | `holdout_power_v8261.json` |
+| `scanner` | The two scanners find planted patterns | `chain/scan9.py`, `holdout/holdout_2011.py` | self-check |
+| `shuffle` | When a plain shuffle gives wrong error rates | `calibration/stress.py` | `stress.json` |
+| `exact` | Exact match counts against full enumeration | `calibration/check.py` | self-check |
+| `rewire200` | Rewiring test, first 200 graphs | `rewiring/rewire_10000.py` | `rewire_200.json` |
+| `holm` | Correction for the number of tests | `rewiring/multiplicity.py` | `multiplicity.json` |
 
-Results without a script here: `chain/chain_verification.json`, `chain/chain_dedupe.json` and `chain/tx_accounting.json` (chain
-checks), `rewiring/g2_rewire_10000_summary.json` (the 10,000-graph run) and `rewiring/multiplicity_v8261_families.json` (Holm).
-
-## Long commands
+## Chain: needs the public files (0.9 GB)
 
 ```bash
-python3 holdout/holdout_v826.py --raw RAW --out OUT --label v822controls \
-  --controls holdout/holdout_2011_controls_v822_reconstructed.json \
-  --expect-sha256 0e2e766e52f887b9ca92dfc84e9c4e0267c0ce9c1197e4bac84214df84ed1d1e
-
-cd rewiring && gcc -O2 -shared -fPIC -o libbfs.so bfs.c
-for w in 0 1 2 3; do python3 rewire_matched_controls.py $w 250 part$w.json & done; wait
-python3 rewire_matched_controls.py merge out.json part0.json part1.json part2.json part3.json
+python3 data/fetch_chain.py            # resumes; checks each of the 2,178 files against data/MANIFEST.txt
+python3 data/fetch_chain.py --check    # checks only
 ```
 
-## Data that is not here
+| Name | Question | Script | Stored result |
+|---|---|---|---|
+| `verify` | Every header, proof of work, Merkle root and transaction id | `chain/verify_chain.py` | `chain_verification.json`, `chain_dedupe.json`, `tx_accounting.json`, `chain_coverage.json` |
+| `scan` | Nine byte forms of 2,354,411 in every block | `chain/scan9.py` | `scan9_2009_2011.json` |
+| `holdout` | 2011 holdout against 10,000 random patterns | `holdout/holdout_v826.py` | `holdout_2011_v822controls.json` |
+| `ancestry` | Family tree of the two transactions of 2010 | `chain/ancestry_check.py` | `../results/item4_chain.json` |
+| `graph` | Transaction graph of heights 0–100,409 | `rewiring/build_graph.py` | `graph.npz` |
 
-- **Chain files.** FairOnChain raw data, JSON lines, one folder per day: <https://files.deepmining.ch/files/bitcoin/raw/>.
-  RAW is the folder that holds `2009/`, `2010/`, `2011/` and `2012/`. The run used heights 0–160,189. The years 2009 to 2011 are
-  heights 0–160,036: 160,037 blocks and 2,119,779 transactions. ARCHIVES is a folder with the same files of 2009 and 2010 in four
-  ZIP files; the names are at the top of `ancestry_check.py`.
-- **Name cohorts.** They are lists of real people, so only the counts are published. Wikidata query, English labels:
-  C1 `?p wdt:P31 wd:Q5 ; wdt:P106 wd:Q82594` (limit 30,000), SHA-256 `a678b16e95e8924018b0bb2041fa2cd0ea2db71113628bd338e63d6ea9b7af7c`;
-  C2 `?p wdt:P31 wd:Q5 ; wdt:P27 wd:Q17` (limit 100,000), SHA-256 `96fb160af58b7eae0329c8e8887271ee9203555f56855876a57c413939f0392c`.
-  Input form: `{"rows": [{"label": "Given Family"}]}`. Wikidata changes, so a new query gives slightly different counts.
-- **Word list.** `/usr/share/dict/american-english`, SHA-256 `9e66281f7e51445eab6857488ff6e3d768afffadb7fb1adbef5e4617bee4a53b`.
+The files cover heights 0–160,189 (2,124,780 transactions). The last 153 blocks are from 1 January 2012. The years 2009 to 2011
+are heights 0–160,036: 160,037 blocks and 2,119,779 transactions.
+
+## Long: about 100 CPU minutes
+
+| Name | Question | Script | Stored result |
+|---|---|---|---|
+| `rewire` | Rewiring test of A and B, 10,000 graphs | `rewiring/rewire_10000.py` | `rewire_10000.json` |
+| `matched` | The same test on 80 ordinary transactions | `rewiring/rewire_matched_controls.py` | `rewire_matched_controls.json` |
+
+The result does not depend on the number of workers. The seeds are in the scripts.
 
 ## How to read the results
 
@@ -52,9 +56,26 @@ python3 rewire_matched_controls.py merge out.json part0.json part1.json part2.js
 - The first control in `le1_rerun.json` (letter shuffles, 100%) cannot fail. The paper withdraws it. It is kept for the record.
 - Rewiring: 20 of 20 real pairs matched on chain length also give p < 0.01 for shared ancestors. Without that match it is 7 of 20.
   The small p-value of A and B is therefore not special to them.
+- `rewiring/p_values.json` lists the 515 registered tests as input. Its four rewiring rows hold the first run with 200 graphs.
 
-## Licence of derived chain data
+## Name lists
 
-`rewiring/graph.npz` and the chain result files derive from the FairOnChain data (CC BY-SA 4.0; Tovanich et al., "SoK: Unified
-Blockchain Data Structure", BCCA 2025, doi 10.1109/BCCA66705.2025.11229695). They are available under CC BY-SA 4.0. `graph.npz`
-is a changed form: it keeps heights, counts, values and parent links only.
+`names/letter_sums.json` holds only the letter sums (A = 1) of two groups of real people from Wikidata. That is enough to rebuild
+the rates of the name rule exactly. The names themselves are not published, so `iam_paths_C1.json` and `iam_paths_C2.json` are the
+only two stored results that cannot be rebuilt from this repository. With your own lists:
+
+```bash
+python3 names/fetch_names.py C2 C2.json       # Wikidata changes: expect slightly different counts
+python3 names/iam_paths.py C2.json out.json
+```
+
+SHA-256 of the lists used: C1 `a678b16e95e8924018b0bb2041fa2cd0ea2db71113628bd338e63d6ea9b7af7c`,
+C2 `96fb160af58b7eae0329c8e8887271ee9203555f56855876a57c413939f0392c` (fetched on 13 December 2026).
+
+## Licences of the data
+
+- **Chain data:** FairOnChain (CC BY-SA 4.0; Tovanich et al., "SoK: Unified Blockchain Data Structure", BCCA 2025,
+  doi 10.1109/BCCA66705.2025.11229695), <https://files.deepmining.ch/files/bitcoin/raw/>. `rewiring/graph.npz`,
+  `chain/matched_transactions.json` and the chain result files derive from it and are available under CC BY-SA 4.0. `graph.npz` is a
+  changed form: it keeps heights, counts, values and parent links only.
+- **Word list:** `words/american-english` is the Debian `wamerican` list, unchanged. See `words/american-english.LICENSE.txt`.

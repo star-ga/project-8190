@@ -1,0 +1,22 @@
+{
+ "names": 3000,
+ "with_I_AM_initial_surname_path": 28,
+ "share": 0.009333333333333334,
+ "with_surname_of_exactly_4": 27,
+ "reference_grid_surnames": [
+  "ASMA",
+  "ASMAR",
+  "MAEZ",
+  "MARY",
+  "MARYE",
+  "MYRA",
+  "RAMM",
+  "RAMS",
+  "RAMY",
+  "RARY",
+  "RUHL"
+ ],
+ "ruhl_in_census_list": true,
+ "planted_control_found": true,
+ "surnames_used": 87783
+}

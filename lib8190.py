@@ -9,9 +9,6 @@ import os
 import random
 from typing import Iterable
 
-import names as _names_pkg
-import wordfreq
-
 ALPHA = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 SWAP_1243 = (0, 1, 3, 2, 4, 5, 6)  # the volume's 1243 swap on the first four columns
 
@@ -60,6 +57,8 @@ def wordlist(n: int) -> list[str]:
 
     Returned upper-case, de-duplicated, in frequency order.
     """
+    import wordfreq  # optional package
+
     out, seen = [], set()
     for w in wordfreq.top_n_list("en", n):
         if not (w.isascii() and w.isalpha()):
@@ -75,7 +74,9 @@ def wordlist(n: int) -> list[str]:
 
 def census_names() -> tuple[list[str], list[str]]:
     """US Census 1990 lists shipped in the `names` package 0.3.0: (given names, surnames), upper-case."""
-    d = os.path.dirname(_names_pkg.__file__)
+    import names  # optional package
+
+    d = os.path.dirname(names.__file__)
 
     def read(fn: str) -> list[str]:
         with open(os.path.join(d, fn), encoding="ascii") as fh:

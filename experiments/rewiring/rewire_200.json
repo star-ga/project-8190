@@ -1,0 +1,79 @@
+{
+ "replicates": 200,
+ "rounds": 10,
+ "seed": 20261219,
+ "mode": "independent_from_observed",
+ "mean_accepted_swaps_per_replicate": 59053.705,
+ "edges": 193007,
+ "min_possible_p_two_sided": 0.009950248756218905,
+ "tests": {
+  "anc_A": {
+   "observed": 15615,
+   "null_median": 9.0,
+   "null_q1_q3": [
+    4.0,
+    20.25
+   ],
+   "null_max": 13920,
+   "k_null_ge_obs": 0,
+   "frac_null_ge": 0.0,
+   "cp95_frac_null_ge": [
+    0.0,
+    0.01827534
+   ],
+   "p_ge": 0.004975124378109453,
+   "p_two_sided": 0.009950248756218905
+  },
+  "anc_B": {
+   "observed": 50930,
+   "null_median": 22.0,
+   "null_q1_q3": [
+    10.0,
+    46.0
+   ],
+   "null_max": 38123,
+   "k_null_ge_obs": 0,
+   "frac_null_ge": 0.0,
+   "cp95_frac_null_ge": [
+    0.0,
+    0.01827534
+   ],
+   "p_ge": 0.004975124378109453,
+   "p_two_sided": 0.009950248756218905
+  },
+  "cbanc_B": {
+   "observed": 11760,
+   "null_median": 1.0,
+   "null_q1_q3": [
+    1.0,
+    2.0
+   ],
+   "null_max": 15947,
+   "k_null_ge_obs": 5,
+   "frac_null_ge": 0.025,
+   "cp95_frac_null_ge": [
+    0.008166166,
+    0.057374351
+   ],
+   "p_ge": 0.029850746268656716,
+   "p_two_sided": 0.05970149253731343
+  },
+  "shared_AB": {
+   "observed": 15605,
+   "null_median": 0.0,
+   "null_q1_q3": [
+    0.0,
+    0.0
+   ],
+   "null_max": 32,
+   "k_null_ge_obs": 0,
+   "frac_null_ge": 0.0,
+   "cp95_frac_null_ge": [
+    0.0,
+    0.01827534
+   ],
+   "p_ge": 0.004975124378109453,
+   "p_two_sided": 0.009950248756218905
+  }
+ }
+}

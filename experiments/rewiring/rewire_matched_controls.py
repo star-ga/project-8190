@@ -6,11 +6,14 @@ special about A and B. One set of rewired graphs is used for all targets.
 
 Two matched pools per target. M1: within 1,000 blocks of the target, same input and output counts, script class,
 zero-fee flag and self-transfer flag. M2: M1, and chain length within 10% (or 5 steps).
-Usage: python3 rewire_matched_controls.py <worker 0..k> <replicates> <out.json>      (then: merge <out> <part>...)
+Usage: python3 rewire_matched_controls.py all 250 <out.json>          four workers with 250 graphs each, then the merge
+       python3 rewire_matched_controls.py <worker 0..k> <replicates> <part.json>      one worker
+       python3 rewire_matched_controls.py merge <out.json> <part.json>...
 """
 import ctypes
 import json
 import os
+import subprocess
 import sys
 
 import numpy as np
@@ -145,5 +148,12 @@ def merge(out, parts):
 if __name__ == "__main__":
     if sys.argv[1] == "merge":
         merge(sys.argv[2], sys.argv[3:])
+    elif sys.argv[1] == "all":
+        parts = [f"{sys.argv[3]}.part{w}" for w in range(4)]
+        jobs = [subprocess.Popen([sys.executable, os.path.abspath(__file__), str(w), sys.argv[2], part])
+                for w, part in enumerate(parts)]
+        if any([j.wait() for j in jobs]):
+            sys.exit("a worker failed")
+        merge(sys.argv[3], parts)
     else:
         run(int(sys.argv[1]), int(sys.argv[2]), sys.argv[3])

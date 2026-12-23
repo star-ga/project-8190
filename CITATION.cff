@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Project 8190: One Second. Satoshi Nakamoto, a timestamp and a letter matrix"
+type: dataset
+authors:
+  - name: "STARGA, Inc."
+    website: "https://star.ga"
+version: "8.32"
+date-released: "2026-12-22"
+url: "https://star.ga/research/project-8190"
+repository-code: "https://github.com/star-ga/project-8190-one-second"

@@ -1,0 +1,42 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1140 280' width='1140' height='280' role='img' aria-label='Eleven seconds of 3 January 2009 pass the name rule, one passes both rules'>
+<title>Eleven seconds of 3 January 2009 pass the name rule, one passes both rules</title>
+<rect x='0' y='0' width='1140' height='280' rx='10' fill='#faf5ea'/>
+<text x='60' y='46' font-family='Helvetica, Arial, sans-serif' font-size='21' fill='#2b2620' text-anchor='start' font-weight='700'>One day has 86,400 seconds. The name rule keeps 11 of them.</text>
+<text x='60' y='72' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#6b6252' text-anchor='start' font-weight='400'>Rule: Unix time mod 8,190 = 365. The second rule (mod 5,915 = 365) was chosen after we saw the timestamp.</text>
+<rect x='60' y='140' width='1020' height='24' rx='4' fill='#f0e7d3'/>
+<line x1='60' y1='168' x2='60' y2='175' stroke='#b9ad95' stroke-width='1'/>
+<text x='60' y='193' font-family='Menlo, Consolas, DejaVu Sans Mono, monospace' font-size='13' fill='#6b6252' text-anchor='middle' font-weight='400'>00:00</text>
+<line x1='187.5' y1='168' x2='187.5' y2='175' stroke='#b9ad95' stroke-width='1'/>
+<text x='187.5' y='193' font-family='Menlo, Consolas, DejaVu Sans Mono, monospace' font-size='13' fill='#6b6252' text-anchor='middle' font-weight='400'>03:00</text>
+<line x1='315' y1='168' x2='315' y2='175' stroke='#b9ad95' stroke-width='1'/>
+<text x='315' y='193' font-family='Menlo, Consolas, DejaVu Sans Mono, monospace' font-size='13' fill='#6b6252' text-anchor='middle' font-weight='400'>06:00</text>
+<line x1='442.5' y1='168' x2='442.5' y2='175' stroke='#b9ad95' stroke-width='1'/>
+<text x='442.5' y='193' font-family='Menlo, Consolas, DejaVu Sans Mono, monospace' font-size='13' fill='#6b6252' text-anchor='middle' font-weight='400'>09:00</text>
+<line x1='570' y1='168' x2='570' y2='175' stroke='#b9ad95' stroke-width='1'/>
+<text x='570' y='193' font-family='Menlo, Consolas, DejaVu Sans Mono, monospace' font-size='13' fill='#6b6252' text-anchor='middle' font-weight='400'>12:00</text>
+<line x1='697.5' y1='168' x2='697.5' y2='175' stroke='#b9ad95' stroke-width='1'/>
+<text x='697.5' y='193' font-family='Menlo, Consolas, DejaVu Sans Mono, monospace' font-size='13' fill='#6b6252' text-anchor='middle' font-weight='400'>15:00</text>
+<line x1='825' y1='168' x2='825' y2='175' stroke='#b9ad95' stroke-width='1'/>
+<text x='825' y='193' font-family='Menlo, Consolas, DejaVu Sans Mono, monospace' font-size='13' fill='#6b6252' text-anchor='middle' font-weight='400'>18:00</text>
+<line x1='952.5' y1='168' x2='952.5' y2='175' stroke='#b9ad95' stroke-width='1'/>
+<text x='952.5' y='193' font-family='Menlo, Consolas, DejaVu Sans Mono, monospace' font-size='13' fill='#6b6252' text-anchor='middle' font-weight='400'>21:00</text>
+<line x1='1080' y1='168' x2='1080' y2='175' stroke='#b9ad95' stroke-width='1'/>
+<text x='1080' y='193' font-family='Menlo, Consolas, DejaVu Sans Mono, monospace' font-size='13' fill='#6b6252' text-anchor='middle' font-weight='400'>24:00</text>
+<rect x='59.184' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='155.872' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='252.559' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='349.247' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='445.934' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='542.622' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='639.309' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='735.997' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='831.684' y='126' width='8' height='52' rx='3' fill='#c2491d'/>
+<text x='835.684' y='116' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#2b2620' text-anchor='middle' font-weight='700'>18:15:05  Genesis block</text>
+<rect x='929.372' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='1026.06' y='134' width='6' height='36' rx='3' fill='#00806a'/>
+<rect x='60' y='216' width='12' height='12' rx='2' fill='#00806a'/>
+<text x='80' y='227' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='start' font-weight='400'>passes the name rule (10)</text>
+<rect x='280' y='216' width='12' height='12' rx='2' fill='#c2491d'/>
+<text x='300' y='227' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='start' font-weight='400'>passes both rules (1)</text>
+<text x='60' y='258' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#6b6252' text-anchor='start' font-weight='400'>The number 365 was read from the timestamp itself, so this second could not fail. 20,000 of 20,000 random timestamps pass the same way.</text>
+</svg>

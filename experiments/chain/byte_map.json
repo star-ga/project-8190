@@ -1,0 +1,146 @@
+{
+ "A": {
+  "block": 84201,
+  "block_time_utc": "2010-10-09 09:15:18",
+  "txid": "e5d2ec9b70f333b85127702b4c337aaecd9e422e6e22d072ea261e5df0e14a5a",
+  "input_script_bytes": 140,
+  "hits": [
+   {
+    "byte_order": "big",
+    "bytes": "23 ec eb",
+    "script_offset": 105,
+    "field": "public key x",
+    "offset_in_field": 29
+   }
+  ],
+  "fields": [
+   {
+    "field": "push",
+    "start": 0,
+    "length": 1
+   },
+   {
+    "field": "DER header",
+    "start": 1,
+    "length": 2
+   },
+   {
+    "field": "DER header of r",
+    "start": 3,
+    "length": 2
+   },
+   {
+    "field": "signature r",
+    "start": 5,
+    "length": 33
+   },
+   {
+    "field": "DER header of s",
+    "start": 38,
+    "length": 2
+   },
+   {
+    "field": "signature s",
+    "start": 40,
+    "length": 33
+   },
+   {
+    "field": "hash type",
+    "start": 73,
+    "length": 1
+   },
+   {
+    "field": "push",
+    "start": 74,
+    "length": 1
+   },
+   {
+    "field": "key prefix 04",
+    "start": 75,
+    "length": 1
+   },
+   {
+    "field": "public key x",
+    "start": 76,
+    "length": 32
+   },
+   {
+    "field": "public key y",
+    "start": 108,
+    "length": 32
+   }
+  ]
+ },
+ "B": {
+  "block": 93091,
+  "block_time_utc": "2010-11-21 07:22:51",
+  "txid": "180fa54461f71b306df4631f36b48adce21f18fb83cfc74bedf2e12b42db829f",
+  "input_script_bytes": 138,
+  "hits": [
+   {
+    "byte_order": "little",
+    "bytes": "eb ec 23",
+    "script_offset": 60,
+    "field": "signature s",
+    "offset_in_field": 21
+   }
+  ],
+  "fields": [
+   {
+    "field": "push",
+    "start": 0,
+    "length": 1
+   },
+   {
+    "field": "DER header",
+    "start": 1,
+    "length": 2
+   },
+   {
+    "field": "DER header of r",
+    "start": 3,
+    "length": 2
+   },
+   {
+    "field": "signature r",
+    "start": 5,
+    "length": 32
+   },
+   {
+    "field": "DER header of s",
+    "start": 37,
+    "length": 2
+   },
+   {
+    "field": "signature s",
+    "start": 39,
+    "length": 32
+   },
+   {
+    "field": "hash type",
+    "start": 71,
+    "length": 1
+   },
+   {
+    "field": "push",
+    "start": 72,
+    "length": 1
+   },
+   {
+    "field": "key prefix 04",
+    "start": 73,
+    "length": 1
+   },
+   {
+    "field": "public key x",
+    "start": 74,
+    "length": 32
+   },
+   {
+    "field": "public key y",
+    "start": 106,
+    "length": 32
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+name: reproduce
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quick:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python reproduce.py --selftest
+      - run: python reproduce.py --set quick
+      - name: Figures match the stored results
+        run: python figures/make_figures.py && git diff --exit-code figures/
+      - if: always()
+        run: cat out/REPORT.md >> "$GITHUB_STEP_SUMMARY"

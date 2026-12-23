@@ -1,9 +1,9 @@
-"""v8.26.1 (methodology M5): chance expectation of the nine-pattern hits under uniform bytes.
+"""Chance expectation of the nine-pattern hits under uniform bytes.
 
 Each pattern of L bytes has about sum over blocks of (block bytes - L + 1) / 256^L chance hits if bytes were
 uniform. Block serializations are not uniform (opcodes, lengths, zero padding), so this is a reference scale,
-not a null model. Reads scan9/results/scan9_2009_2011.json; writes the expectation next to the observed counts.
-Usage: python3 -I scripts/scan9_expectation.py scan9/results/scan9_2009_2011.json <out.json>
+not a null model. Reads the scan result and writes the expectation next to the observed counts.
+Usage: python3 scan9_expectation.py scan9_2009_2011.json <out.json>
 """
 import json
 import sys
@@ -21,7 +21,7 @@ def main(src, out):
     for k, L in LEN.items():
         rows[k] = {"length": L, "observed_2009_2011": d["summary"][k]["occurrences_2009_2011"],
                    "expected_uniform_bytes": (nbytes - (L - 1) * nblocks) / 256 ** L}
-    res = {"source": src, "bytes_2009_2011": nbytes, "blocks_2009_2011": nblocks, "patterns": rows,
+    res = {"bytes_2009_2011": nbytes, "blocks_2009_2011": nblocks, "patterns": rows,
            "note": "uniform-byte reference scale; block bytes are not uniform"}
     with open(out, "w") as fh:
         json.dump(res, fh, indent=1)

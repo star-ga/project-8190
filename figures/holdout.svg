@@ -1,0 +1,73 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1140 366' width='1140' height='366' role='img' aria-label='2011 holdout: the pattern occurs in 46 transactions, the median random pattern in 49'>
+<title>2011 holdout: the pattern occurs in 46 transactions, the median random pattern in 49</title>
+<rect x='0' y='0' width='1140' height='366' rx='10' fill='#faf5ea'/>
+<text x='60' y='46' font-family='Helvetica, Arial, sans-serif' font-size='21' fill='#2b2620' text-anchor='start' font-weight='700'>On new data the pattern is ordinary</text>
+<text x='60' y='72' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#6b6252' text-anchor='start' font-weight='400'>Transactions of 2011 that hold the pattern, against 10,000 random patterns. 6,595 of them occur as often or more.</text>
+<line x1='110' y1='300' x2='1080' y2='300' stroke='#ddd1b8' stroke-width='1'/>
+<text x='100' y='305' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#6b6252' text-anchor='end' font-weight='400'>0</text>
+<line x1='110' y1='240' x2='1080' y2='240' stroke='#ddd1b8' stroke-width='1'/>
+<text x='100' y='245' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#6b6252' text-anchor='end' font-weight='400'>400</text>
+<line x1='110' y1='180' x2='1080' y2='180' stroke='#ddd1b8' stroke-width='1'/>
+<text x='100' y='185' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#6b6252' text-anchor='end' font-weight='400'>800</text>
+<line x1='110' y1='120' x2='1080' y2='120' stroke='#ddd1b8' stroke-width='1'/>
+<text x='100' y='125' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#6b6252' text-anchor='end' font-weight='400'>1,200</text>
+<path d='M130.4 300V300Q130.4 299 131.4 299H146.8Q147.8 299 147.8 300V300Z' fill='#b9ad95'/>
+<path d='M149.8 300V300Q149.8 299 150.8 299H166.2Q167.2 299 167.2 300V300Z' fill='#b9ad95'/>
+<path d='M169.2 300V300Q169.2 299 170.2 299H185.6Q186.6 299 186.6 300V300Z' fill='#b9ad95'/>
+<path d='M188.6 300V299.8Q188.6 295.8 192.6 295.8H202Q206 295.8 206 299.8V300Z' fill='#b9ad95'/>
+<path d='M208 300V297.55Q208 293.55 212 293.55H221.4Q225.4 293.55 225.4 297.55V300Z' fill='#b9ad95'/>
+<path d='M227.4 300V288.7Q227.4 284.7 231.4 284.7H240.8Q244.8 284.7 244.8 288.7V300Z' fill='#b9ad95'/>
+<path d='M246.8 300V278.35Q246.8 274.35 250.8 274.35H260.2Q264.2 274.35 264.2 278.35V300Z' fill='#b9ad95'/>
+<path d='M266.2 300V257.95Q266.2 253.95 270.2 253.95H279.6Q283.6 253.95 283.6 257.95V300Z' fill='#b9ad95'/>
+<path d='M285.6 300V233.65Q285.6 229.65 289.6 229.65H299Q303 229.65 303 233.65V300Z' fill='#b9ad95'/>
+<path d='M305 300V215.65Q305 211.65 309 211.65H318.4Q322.4 211.65 322.4 215.65V300Z' fill='#b9ad95'/>
+<path d='M324.4 300V184.3Q324.4 180.3 328.4 180.3H337.8Q341.8 180.3 341.8 184.3V300Z' fill='#b9ad95'/>
+<path d='M343.8 300V171.1Q343.8 167.1 347.8 167.1H357.2Q361.2 167.1 361.2 171.1V300Z' fill='#b9ad95'/>
+<path d='M363.2 300V172Q363.2 168 367.2 168H376.6Q380.6 168 380.6 172V300Z' fill='#b9ad95'/>
+<path d='M382.6 300V175.6Q382.6 171.6 386.6 171.6H396Q400 171.6 400 175.6V300Z' fill='#b9ad95'/>
+<path d='M402 300V190Q402 186 406 186H415.4Q419.4 186 419.4 190V300Z' fill='#b9ad95'/>
+<path d='M421.4 300V206.2Q421.4 202.2 425.4 202.2H434.8Q438.8 202.2 438.8 206.2V300Z' fill='#b9ad95'/>
+<path d='M440.8 300V220Q440.8 216 444.8 216H454.2Q458.2 216 458.2 220V300Z' fill='#b9ad95'/>
+<path d='M460.2 300V236.2Q460.2 232.2 464.2 232.2H473.6Q477.6 232.2 477.6 236.2V300Z' fill='#b9ad95'/>
+<path d='M479.6 300V249.7Q479.6 245.7 483.6 245.7H493Q497 245.7 497 249.7V300Z' fill='#b9ad95'/>
+<path d='M499 300V264.55Q499 260.55 503 260.55H512.4Q516.4 260.55 516.4 264.55V300Z' fill='#b9ad95'/>
+<path d='M518.4 300V274.45Q518.4 270.45 522.4 270.45H531.8Q535.8 270.45 535.8 274.45V300Z' fill='#b9ad95'/>
+<path d='M537.8 300V280.6Q537.8 276.6 541.8 276.6H551.2Q555.2 276.6 555.2 280.6V300Z' fill='#b9ad95'/>
+<path d='M557.2 300V287.5Q557.2 283.5 561.2 283.5H570.6Q574.6 283.5 574.6 287.5V300Z' fill='#b9ad95'/>
+<path d='M576.6 300V287.2Q576.6 283.2 580.6 283.2H590Q594 283.2 594 287.2V300Z' fill='#b9ad95'/>
+<path d='M596 300V290.95Q596 286.95 600 286.95H609.4Q613.4 286.95 613.4 290.95V300Z' fill='#b9ad95'/>
+<path d='M615.4 300V293.35Q615.4 289.35 619.4 289.35H628.8Q632.8 289.35 632.8 293.35V300Z' fill='#b9ad95'/>
+<path d='M634.8 300V296.5Q634.8 292.5 638.8 292.5H648.2Q652.2 292.5 652.2 296.5V300Z' fill='#b9ad95'/>
+<path d='M654.2 300V297.7Q654.2 293.7 658.2 293.7H667.6Q671.6 293.7 671.6 297.7V300Z' fill='#b9ad95'/>
+<path d='M673.6 300V297.7Q673.6 293.7 677.6 293.7H687Q691 293.7 691 297.7V300Z' fill='#b9ad95'/>
+<path d='M693 300V296.95Q693 292.95 697 292.95H706.4Q710.4 292.95 710.4 296.95V300Z' fill='#b9ad95'/>
+<path d='M712.4 300V296.05Q712.4 292.05 716.4 292.05H725.8Q729.8 292.05 729.8 296.05V300Z' fill='#b9ad95'/>
+<path d='M731.8 300V296.5Q731.8 292.5 735.8 292.5H745.2Q749.2 292.5 749.2 296.5V300Z' fill='#b9ad95'/>
+<path d='M751.2 300V297.1Q751.2 293.1 755.2 293.1H764.6Q768.6 293.1 768.6 297.1V300Z' fill='#b9ad95'/>
+<path d='M770.6 300V299.2Q770.6 295.2 774.6 295.2H784Q788 295.2 788 299.2V300Z' fill='#b9ad95'/>
+<path d='M790 300V298.6Q790 294.6 794 294.6H803.4Q807.4 294.6 807.4 298.6V300Z' fill='#b9ad95'/>
+<path d='M809.4 300V298.45Q809.4 294.45 813.4 294.45H822.8Q826.8 294.45 826.8 298.45V300Z' fill='#b9ad95'/>
+<path d='M828.8 300V299.05Q828.8 295.05 832.8 295.05H842.2Q846.2 295.05 846.2 299.05V300Z' fill='#b9ad95'/>
+<path d='M848.2 300V298.9Q848.2 294.9 852.2 294.9H861.6Q865.6 294.9 865.6 298.9V300Z' fill='#b9ad95'/>
+<path d='M867.6 300V298.45Q867.6 294.45 871.6 294.45H881Q885 294.45 885 298.45V300Z' fill='#b9ad95'/>
+<path d='M887 300V299.5Q887 295.5 891 295.5H900.4Q904.4 295.5 904.4 299.5V300Z' fill='#b9ad95'/>
+<path d='M906.4 300V300Q906.4 296.55 909.85 296.55H920.35Q923.8 296.55 923.8 300V300Z' fill='#b9ad95'/>
+<path d='M925.8 300V299.35Q925.8 295.35 929.8 295.35H939.2Q943.2 295.35 943.2 299.35V300Z' fill='#b9ad95'/>
+<path d='M945.2 300V300Q945.2 297.9 947.3 297.9H960.5Q962.6 297.9 962.6 300V300Z' fill='#b9ad95'/>
+<path d='M964.6 300V300Q964.6 296.7 967.9 296.7H978.7Q982 296.7 982 300V300Z' fill='#b9ad95'/>
+<path d='M984 300V299.65Q984 295.65 988 295.65H997.4Q1001.4 295.65 1001.4 299.65V300Z' fill='#b9ad95'/>
+<path d='M1003.4 300V300Q1003.4 297.15 1006.25 297.15H1017.95Q1020.8 297.15 1020.8 300V300Z' fill='#b9ad95'/>
+<path d='M1022.8 300V300Q1022.8 297.9 1024.9 297.9H1038.1Q1040.2 297.9 1040.2 300V300Z' fill='#b9ad95'/>
+<path d='M1042.2 300V300Q1042.2 298.5 1043.7 298.5H1058.1Q1059.6 298.5 1059.6 300V300Z' fill='#b9ad95'/>
+<path d='M1061.6 300V300Q1061.6 298.65 1062.95 298.65H1077.65Q1079 298.65 1079 300V300Z' fill='#b9ad95'/>
+<text x='110' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>20</text>
+<text x='304' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>40</text>
+<text x='498' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>60</text>
+<text x='692' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>80</text>
+<text x='886' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>100</text>
+<text x='1080' y='322' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#2b2620' text-anchor='middle' font-weight='400'>120</text>
+<line x1='362.2' y1='100' x2='362.2' y2='300' stroke='#c2491d' stroke-width='2.5'/>
+<text x='352.2' y='112' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#2b2620' text-anchor='end' font-weight='700'>our pattern: 46</text>
+<text x='1080' y='286' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#6b6252' text-anchor='end' font-weight='400'>337 more patterns at 120 or above, not drawn</text>
+<text x='595' y='346' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#6b6252' text-anchor='middle' font-weight='400'>transactions with the pattern (columns are 2 wide; vertical axis: number of random patterns)</text>
+</svg>

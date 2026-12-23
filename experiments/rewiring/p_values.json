@@ -1,0 +1,3609 @@
+{
+"rows": [
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C1 unique-leader rate vs random-root null",
+"p": 0.5825590185069159
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C1 leader=7A rate vs random-root null",
+"p": 0.3142481977272647
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C2 unique-leader rate vs random-root null",
+"p": 0.71940747822349
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C2 leader=7A rate vs random-root null",
+"p": 0.1908647183033455
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C3 unique-leader rate vs random-root null",
+"p": 0.71940747822349
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C3 leader=7A rate vs random-root null",
+"p": 0.545955512331035
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C4 unique-leader rate vs random-root null",
+"p": 0.10830655312074419
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C4 leader=7A rate vs random-root null",
+"p": 0.9198396613632999
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C1 sensitivity multi",
+"p": 0.8160837996248897
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C1 sensitivity tol1e-6",
+"p": 0.9512607619249184
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C1 sensitivity tol1e-12",
+"p": 0.9512607619249184
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C1 sensitivity closed",
+"p": 0.5905340251893821
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 residue 365 mod 8190 binomial",
+"p": 0.6667402849846177
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 residue 365 mod 8190 residue-rank",
+"p": 0.7803418803418803
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 residue 365 mod 2340 binomial",
+"p": 0.3208917460189074
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 residue 365 mod 2340 residue-rank",
+"p": 0.8717948717948718
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 residue 365 mod 676 binomial",
+"p": 0.41148235612621903
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 residue 365 mod 676 residue-rank",
+"p": 0.8224852071005917
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 residue 365 mod 212940 binomial",
+"p": 0.08169944577738845
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 residue 365 mod 212940 residue-rank",
+"p": 0.08100403869634638
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 joint unique-leader and residue 8190",
+"p": 0.5678925825913245
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C1 unique-leader 2009 vs 2010 Fisher",
+"p": 0.8960426277194227
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C1 unique-leader tx_count==1 vs >1 Fisher",
+"p": 0.8955813054601656
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g1_pvalues.json",
+"test": "G1 C1 unique-leader heterogeneity across 10 height deciles",
+"p": 0.49869806637980907
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M0 anc_inf",
+"p": 0.31411530815109345
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M0 anc_100",
+"p": 0.31809145129224653
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M0 cbanc_inf",
+"p": 0.3061630218687873
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M0 desc_inf",
+"p": 0.7872763419483101
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M0 desc_100",
+"p": 0.7872763419483101
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M0 depth",
+"p": 0.34592445328031807
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M1 anc_inf",
+"p": 0.3166332665330661
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M1 anc_100",
+"p": 0.32064128256513025
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M1 cbanc_inf",
+"p": 0.30861723446893785
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M1 desc_inf",
+"p": 0.7855711422845691
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M1 desc_100",
+"p": 0.7855711422845691
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M1 depth",
+"p": 0.3486973947895792
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M2 anc_inf",
+"p": 0.3076923076923077
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M2 anc_100",
+"p": 0.2857142857142857
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M2 cbanc_inf",
+"p": 0.3516483516483517
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M2 desc_inf",
+"p": 0.4835164835164835
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M2 desc_100",
+"p": 0.4835164835164835
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3a anc_inf",
+"p": 0.43478260869565216
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3a anc_100",
+"p": 0.43478260869565216
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3a cbanc_inf",
+"p": 0.37681159420289856
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3a desc_inf",
+"p": 0.6666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3a desc_100",
+"p": 0.6666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3b anc_inf",
+"p": 0.3736780258519389
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3b anc_100",
+"p": 0.3707403055229142
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3b cbanc_inf",
+"p": 0.3701527614571093
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3b desc_inf",
+"p": 0.7303172737955347
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 A M3b desc_100",
+"p": 0.7303172737955347
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M0 anc_inf",
+"p": 0.3047695230476952
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M0 anc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M0 cbanc_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M0 desc_inf",
+"p": 0.5925407459254075
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M0 desc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M0 conv_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M0 conv_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M0 depth",
+"p": 0.3047695230476952
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1 anc_inf",
+"p": 0.3785621437856214
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1 anc_100",
+"p": 1.0
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1 cbanc_inf",
+"p": 1.0
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1 desc_inf",
+"p": 0.25737426257374263
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1 desc_100",
+"p": 1.0
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1 conv_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1 conv_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1 depth",
+"p": 0.3785621437856214
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1x anc_inf",
+"p": 0.5063493650634937
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1x anc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1x cbanc_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1x desc_inf",
+"p": 0.21577842215778423
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1x desc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1x conv_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M1x conv_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M2 anc_inf",
+"p": 0.9487683240139035
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M2 anc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M2 cbanc_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M2 desc_inf",
+"p": 0.4237569895723137
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M2 desc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M2 conv_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M2 conv_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3a anc_inf",
+"p": 0.924907509249075
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3a anc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3a cbanc_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3a desc_inf",
+"p": 0.45335466453354667
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3a desc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3a conv_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3a conv_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3b anc_inf",
+"p": 0.38316168383161686
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3b anc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3b cbanc_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3b desc_inf",
+"p": 0.25477452254774524
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3b desc_100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3b conv_inf",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 B M3b conv_100",
+"p": 1.0
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 pair shared ancestors M1_depthinf",
+"p": 0.26617338266173385
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 pair shared ancestors M1_depth100",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 pair shared ancestors M2_depthinf",
+"p": 0.28377162283771623
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_pvalues.json",
+"test": "G2 pair shared ancestors M2_depth100",
+"p": 1.0
+},
+{
+"family": "primary",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "primary",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "primary",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "primary",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "primary",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "primary",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "primary",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.14814814814814814
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.17777777777777778
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.17777777777777778
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.16666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.17777777777777778
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.125
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.16666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.16666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.16666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.17777777777777778
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.17777777777777778
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.125
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.125
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.16666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B4 b_headers_only",
+"p": 0.037037037037037035
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B4 b_impl_only",
+"p": 0.2222222222222222
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B-S1",
+"p": 0.14814814814814814
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.9629629629629629
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.07407407407407407
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.2222222222222222
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.2222222222222222
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.1111111111111111
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.8888888888888888
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.9166666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.9333333333333333
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.875
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.9583333333333334
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.8888888888888888
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.8
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.9583333333333334
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B4 b_headers_only",
+"p": 0.3333333333333333
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B4 b_impl_only",
+"p": 0.9259259259259259
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B-S1",
+"p": 0.9629629629629629
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.5185185185185185
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.6666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.9629629629629629
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.37037037037037035
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.9629629629629629
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.8888888888888888
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.8888888888888888
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.8888888888888888
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.8444444444444444
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.875
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.7916666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.7916666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.8444444444444444
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.9777777777777777
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.7916666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 0.7916666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B3",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B4 b_headers_only",
+"p": 0.6666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B4 b_impl_only",
+"p": 0.8148148148148148
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B-S1",
+"p": 0.8518518518518519
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.4074074074074074
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.7407407407407407
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.6666666666666666
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.2962962962962963
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.7037037037037037
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.14814814814814814
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.9629629629629629
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.07407407407407407
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.2222222222222222
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.2222222222222222
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.1111111111111111
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.4444444444444444
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.7037037037037037
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 1.0
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.2962962962962963
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.9629629629629629
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.7777777777777778
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.4074074074074074
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.7777777777777778
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.5925925925925926
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.3333333333333333
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r all",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C",
+"p": 0.0086991300869913
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C",
+"p": 9.999000099990002e-05
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1 C++",
+"p": 0.1675832416758324
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V2 C++",
+"p": 0.0015998400159984002
+},
+{
+"family": "sensitivity",
+"kind": "validity",
+"source": "code_pvalues.json",
+"test": "V1r C++",
+"p": 0.0081991800819918
+},
+{
+"family": "sensitivity",
+"kind": "stylometry_comparison",
+"source": "code_pvalues.json",
+"test": "B2",
+"p": 0.7037037037037037
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_rewire_frozen.json",
+"test": "G2 rewire frozen anc_A",
+"p": 0.009950248756218905
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_rewire_frozen.json",
+"test": "G2 rewire frozen anc_B",
+"p": 0.009950248756218905
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_rewire_frozen.json",
+"test": "G2 rewire frozen cbanc_B",
+"p": 0.05970149253731343
+},
+{
+"family": "primary",
+"kind": "graph",
+"source": "g2_rewire_frozen.json",
+"test": "G2 rewire frozen shared_AB",
+"p": 0.009950248756218905
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_rewire_local50_supplementary.json",
+"test": "G2 rewire local50 supplementary anc_A",
+"p": 0.4607696151924038
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_rewire_local50_supplementary.json",
+"test": "G2 rewire local50 supplementary anc_B",
+"p": 0.014992503748125937
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_rewire_local50_supplementary.json",
+"test": "G2 rewire local50 supplementary cbanc_B",
+"p": 0.4147926036981509
+},
+{
+"family": "sensitivity",
+"kind": "graph",
+"source": "g2_rewire_local50_supplementary.json",
+"test": "G2 rewire local50 supplementary shared_AB",
+"p": 0.13093453273363317
+}
+]
+}

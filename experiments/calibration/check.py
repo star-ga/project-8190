@@ -1,4 +1,4 @@
-"""Independent WP3 checks. Python 3.10+, standard library."""
+"""Exact permutation distributions of a match count, checked against full enumeration. Standard library."""
 import itertools as it, random, math, time, json, platform, sys
 from collections import Counter
 from functools import lru_cache

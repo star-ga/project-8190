@@ -1,5 +1,4 @@
 {
- "source": "results/holdout_2011_v822controls.json",
  "T": 46,
  "p_rank": 0.6595340465953404,
  "controls": 10000,

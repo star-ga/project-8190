@@ -1,0 +1,90 @@
+{
+ "blocks_present": 160190,
+ "boundaries": {
+  "2010-01-01": {
+   "blocks_before_boundary_but_higher_than_first_after": [],
+   "boundary_ts": 1262304000,
+   "first_height_ts_ge": 32490,
+   "last_height_ts_lt": 32489
+  },
+  "2011-01-01": {
+   "blocks_before_boundary_but_higher_than_first_after": [],
+   "boundary_ts": 1293840000,
+   "first_height_ts_ge": 100410,
+   "last_height_ts_lt": 100409
+  },
+  "2012-01-01": {
+   "blocks_before_boundary_but_higher_than_first_after": [],
+   "boundary_ts": 1325376000,
+   "first_height_ts_ge": 160037,
+   "last_height_ts_lt": 160036
+  }
+ },
+ "boundary_blocks_outside_2009_2011": {
+  "count": 153,
+  "heights": [
+   160037,
+   160038,
+   160039,
+   "...",
+   160187,
+   160188,
+   160189
+  ],
+  "years": [
+   "2012"
+  ]
+ },
+ "header_mismatch": 0,
+ "headers_verified_including_genesis": 160190,
+ "height_gap_count": 0,
+ "heights_present_max": 160189,
+ "heights_present_min": 0,
+ "merkle_mismatch": 0,
+ "note": "calendar year = UTC year of the block timestamp; counts are after dedupe by block hash and (block hash, index)",
+ "per_calendar_year": {
+  "2009": {
+   "blocks": 32490,
+   "first_height": 0,
+   "first_ts_utc": "2009-01-03T18:15:05+00:00",
+   "heights_contiguous": true,
+   "last_height": 32489,
+   "last_ts_utc": "2009-12-31T23:44:29+00:00",
+   "tx_by_block_transaction_count": 32709,
+   "tx_records": 32709
+  },
+  "2010": {
+   "blocks": 67920,
+   "first_height": 32490,
+   "first_ts_utc": "2010-01-01T00:03:54+00:00",
+   "heights_contiguous": true,
+   "last_height": 100409,
+   "last_ts_utc": "2010-12-31T23:54:50+00:00",
+   "tx_by_block_transaction_count": 185305,
+   "tx_records": 185305
+  },
+  "2011": {
+   "blocks": 59627,
+   "first_height": 100410,
+   "first_ts_utc": "2011-01-01T00:05:17+00:00",
+   "heights_contiguous": true,
+   "last_height": 160036,
+   "last_ts_utc": "2011-12-31T23:57:26+00:00",
+   "tx_by_block_transaction_count": 1901765,
+   "tx_records": 1901765
+  },
+  "2012": {
+   "blocks": 153,
+   "first_height": 160037,
+   "first_ts_utc": "2012-01-01T00:00:01+00:00",
+   "heights_contiguous": true,
+   "last_height": 160189,
+   "last_ts_utc": "2012-01-01T23:59:28+00:00",
+   "tx_by_block_transaction_count": 5001,
+   "tx_records": 5001
+  }
+ },
+ "transactions_total": 2124780,
+ "tx_hash_mismatch": 0,
+ "tx_hash_recomputed": 2124780
+}

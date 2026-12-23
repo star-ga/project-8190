@@ -10,8 +10,6 @@ import os
 import sys
 import unicodedata
 
-import names
-
 B = "BITCOIN"
 MIN_SURNAME = 4
 
@@ -88,6 +86,8 @@ def readings(rows, root):
 
 
 def main(cohort, out):
+    import names  # US Census lists; only this step needs the package
+
     d = os.path.dirname(names.__file__)
     with open(os.path.join(d, "dist.all.last"), encoding="ascii") as fh:
         surnames = [ln.split()[0] for ln in fh if ln.strip()]
