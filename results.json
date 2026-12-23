@@ -15,7 +15,7 @@
    },
    {
     "family": "Named keys",
-    "choices": "BITCOIN, SATOSHI, NAKAMOTO, NAKAMOT, zero, reversed name, BITCORN, 3 keys of an excluded lead",
+    "choices": "BITCOIN, SATOSHI, NAKAMOTO, NAKAMOT, zero, reversed name, BITCORN and others",
     "size": 10,
     "basis": "volume pp. 7\u201312; project notes"
    },
@@ -56,24 +56,6 @@
     "basis": "counted here"
    },
    {
-    "family": "Letter orderings (excluded lead)",
-    "choices": "distinct orderings of the matrix letters",
-    "size": 1837916815030103808000000,
-    "basis": "counted here"
-   },
-   {
-    "family": "Segment readings (excluded lead)",
-    "choices": "59 cuts \u00d7 (as is, 25 shifts, free key)",
-    "size": 59,
-    "basis": "counted here"
-   },
-   {
-    "family": "Free second key, 5 letters",
-    "choices": "any 5-letter key",
-    "size": 11881376,
-    "basis": "counted here"
-   },
-   {
     "family": "Digit selections of 8190",
     "choices": "date reading, OpenSSL 0.9.8 reading, 1 read as I or l",
     "size": 4,
@@ -99,9 +81,9 @@
    },
    {
     "family": "Second moduli",
-    "choices": "headline words and officeholder (CHANCELLOR, DARLING) and products",
-    "size": 4,
-    "basis": "volume pp. 5\u20136: 8,190; 5,915; 106,470; 212,940"
+    "choices": "pairs of 15 words: headline, officeholder, name, BITCOIN",
+    "size": 105,
+    "basis": "lower bound; counted here"
    },
    {
     "family": "Digit rule for 2354411",
@@ -147,9 +129,15 @@
    },
    {
     "family": "v8.8 reading tests",
-    "choices": "STAIR/RING, API|SHA, AEVZ, EYE, KEY, MATT and others",
+    "choices": "STAIR/RING, API|SHA, AEVZ, EYE, KEY, given names and others",
     "size": 16,
     "basis": "archive v8.8 register"
+   },
+   {
+    "family": "Unpublished families",
+    "choices": "not itemized",
+    "size": null,
+    "basis": "\u2013"
    }
   ],
   "dates": {
@@ -218,8 +206,7 @@
     ]
    ]
   },
-  "log10_product_all_families": 66.9,
-  "note": "Families overlap and were not all combined; the product only shows the order of size."
+  "note": "Families overlap; no total is given."
  },
  "leads": {
   "leads": [
@@ -235,8 +222,8 @@
     "lead": "Genesis remainder 365",
     "date": "v0.2 (undated)",
     "operation": "1,231,006,505 mod 8,190",
-    "control": "11 qualifying seconds that day",
-    "result": "remainder 365; 11 seconds pass",
+    "control": "other names; seconds of the day",
+    "result": "remainder 365; 11 seconds pass; 1.4\u20133.8% of other names pass",
     "status": "holds as arithmetic"
    },
    {
@@ -251,9 +238,9 @@
     "lead": "CHANCELLOR \u00d7 DARLING = 5,915",
     "date": "v8.x (11\u201314 Dec)",
     "operation": "second modulus from the headline",
-    "control": "lcm 106,470",
-    "result": "one joint second that day; 25 in January",
-    "status": "weakened"
+    "control": "105 word pairs",
+    "result": "26 of 105 pairs leave 365; CHANCELLOR with FOR or BANKS also leaves one second",
+    "status": "failed"
    },
    {
     "lead": "365 \u2192 360 \u2192 72 = BITCOIN",
@@ -323,8 +310,8 @@
     "lead": "IAMMRUHL path",
     "date": "v8.x",
     "operation": "orthogonal path, 8 cells",
-    "control": "9,368 possible 8-cell paths",
-    "result": "one path for this target; rule chosen after (H8)",
+    "control": "9,368 paths; 2,973 names",
+    "result": "one path for this target; 2.7% of names give a similar string; rule chosen after (H8)",
     "status": "open"
    },
    {
@@ -401,11 +388,11 @@
    },
    {
     "lead": "MULH / umulh",
-    "date": "v8.27 (17 Dec)",
-    "operation": "swap 6,7 (1243 on letters 4\u20137); no letter added",
+    "date": "v1 (11 Dec)",
+    "operation": "swap 6,7 (1243 on letters 4\u20137)",
     "control": "OpenSSL 0.9.8h source",
-    "result": "real parallel (in umulh the U only means unsigned); no link to the name",
-    "status": "open"
+    "result": "a term of 2008 code; the 64-bit branches were not compiled for Bitcoin; no link to the name",
+    "status": "weakened"
    },
    {
     "lead": "HITS + Merkle + RSA",
@@ -416,11 +403,11 @@
     "status": "weakened"
    },
    {
-    "lead": "v8.8 readings (STAIR, API|SHA, AEVZ, EYE, KEY, MATT)",
+    "lead": "v8.8 readings (STAIR, API|SHA, AEVZ, EYE, KEY, four-letter given names)",
     "date": "v8.8 (13 Dec)",
     "operation": "16 reading tests",
     "control": "per-test controls",
-    "result": "all within control range",
+    "result": "none passes a correction for 16 tests",
     "status": "failed"
    },
    {
@@ -443,8 +430,8 @@
     "lead": "Future block residues",
     "date": "v8.8",
     "operation": "H15",
-    "control": "height 982,089",
-    "result": "not run",
+    "control": "rule fixed 14 Dec (UTC), blocks 980,074\u2013982,089",
+    "result": "window closes near the end of December 2026",
     "status": "open"
    },
    {
@@ -459,7 +446,7 @@
     "lead": "v8.22 leader-structure reading",
     "date": "v8.22",
     "operation": "interpretation",
-    "control": "lane C",
+    "control": "second analysis",
     "result": "replaced by the null result",
     "status": "superseded"
    },
@@ -475,8 +462,8 @@
     "lead": "Rewiring null",
     "date": "v8.26 (17 Dec)",
     "operation": "10,000 rewired graphs",
-    "control": "structural null",
-    "result": "p 0.0024 (ancestors of A alone); p 0.0002 (ancestors shared by A and B); the random model is too simple (misfit); 200 of 10,000 runs repeated",
+    "control": "20 matched real pairs",
+    "result": "p 0.0002 shared, 0.0016 B, 0.0024 A, 0.030 coinbase B; matched real pairs fail the model too (misfit)",
     "status": "weakened"
    },
    {
@@ -484,7 +471,7 @@
     "date": "v8.25",
     "operation": "multiplicity",
     "control": "10,000 replicates",
-    "result": "replaced by 2 of 24 primary",
+    "result": "replaced: 2 of 24 primary, or 1 if both looks are counted",
     "status": "superseded"
    },
    {
@@ -504,15 +491,15 @@
     "status": "failed"
    },
    {
-    "lead": "Prose closest to one person",
+    "lead": "Author-level prose comparison",
     "date": "v8.24",
     "operation": "character trigrams",
     "control": "SW-2 validation",
-    "result": "rank 1/181 but method failed SW-2",
+    "result": "method failed its own check; no author-level result",
     "status": "weakened"
    },
    {
-    "lead": "C21 effect",
+    "lead": "Effect in the alternative test",
     "date": "v8.29-B (18 Dec)",
     "operation": "alternative test",
     "control": "exact ties",
@@ -520,7 +507,7 @@
     "status": "withdrawn"
    },
    {
-    "lead": "C17 calibration note",
+    "lead": "Calibration note on ties",
     "date": "v8.28",
     "operation": "explanation",
     "control": "float ties",
@@ -564,16 +551,8 @@
     "date": "audit (undated)",
     "operation": "follow outputs",
     "control": "chain record",
-    "result": "40 BTC spent blk 181; 10 BTC blk 92,240",
+    "result": "spent in block 170; its outputs were spent in blocks 181 and 92,240",
     "status": "holds as arithmetic"
-   },
-   {
-    "lead": "21 vs 23 November",
-    "date": "v8.24",
-    "operation": "calendar",
-    "control": "none",
-    "result": "hypothesis undefined",
-    "status": "open"
    },
    {
     "lead": "e = 17 as a personal mark",
@@ -624,11 +603,11 @@
     "status": "weakened"
    },
    {
-    "lead": "RSA off in the build",
+    "lead": "Build without RSA",
     "date": "21 Dec",
-    "operation": "0.1 readme lines 36\u201351",
+    "operation": "readmes of 0.1.0 and 0.1.3",
     "control": "plain build reason",
-    "result": "no-rsa configure, RSA stub; coincidence only",
+    "result": "the readme describes a no-rsa recipe; coincidence only",
     "status": "holds as arithmetic"
    },
    {
@@ -664,7 +643,7 @@
     "status": "weakened"
    },
    {
-    "lead": "VARMUHL / QKOYVF as code words",
+    "lead": "VAR MU H L W as code words",
     "date": "22 Dec",
     "operation": "one word per letter",
     "control": "BIGNUM audit (reported)",
@@ -676,8 +655,8 @@
     "date": "22 Dec",
     "operation": "abbreviation reading of RSA\u00b7ME\u00b7ZV",
     "control": "spelling check",
-    "result": "MERKLE cannot be spelled from the letters (no K)",
-    "status": "open"
+    "result": "MERKLE cannot be spelled from the letters (no K); no test can settle it",
+    "status": "weakened"
    },
    {
     "lead": "9 Feb 2140 end date",
@@ -699,26 +678,27 @@
     "lead": "Blind spend audit of early rewards",
     "date": "review, 22 Dec",
     "operation": "mining-pattern sort, blind to spends",
-    "control": "7,932 other band rewards",
+    "control": "7,932 other rewards of the nonce band",
     "result": "38 of 17,388 vs 1,673 of 7,932 spent by end 2010; association only",
-    "status": "open"
-   },
-   {
-    "lead": "Translation-source test",
-    "date": "project report, 22 Dec",
-    "operation": "2008-era translation tools, many languages",
-    "control": "none on native texts",
-    "result": "no language clearly supported; method and scores not on file",
     "status": "open"
    }
   ],
   "counts": {
    "holds as arithmetic": 9,
-   "weakened": 20,
-   "failed": 17,
+   "weakened": 21,
+   "failed": 18,
    "withdrawn": 4,
    "superseded": 4,
-   "open": 7
+   "open": 3
+  },
+  "unpublished": {
+   "count": 7,
+   "status": {
+    "weakened": 1,
+    "failed": 1,
+    "withdrawn": 2,
+    "open": 3
+   }
   }
  },
  "item4": {

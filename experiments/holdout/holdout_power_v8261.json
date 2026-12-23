@@ -1,0 +1,31 @@
+{
+ "source": "results/holdout_2011_v822controls.json",
+ "T": 46,
+ "p_rank": 0.6595340465953404,
+ "controls": 10000,
+ "control_median": 49.0,
+ "share_controls_below_T": 0.3405,
+ "share_controls_le_T": 0.3857,
+ "min_T_rejected_alpha0.01": 179,
+ "min_T_rejected_alpha0.05": 103,
+ "min_T_rejected_alpha0.01_over_median": 3.6530612244897958,
+ "power_multiplicative": {
+  "1.25": 0.0219,
+  "1.5": 0.034,
+  "2.0": 0.0715,
+  "2.5": 0.1148,
+  "3.0": 0.2073,
+  "4.0": 0.7067,
+  "5.0": 0.9644
+ },
+ "power_additive": {
+  "10": 0.0122,
+  "25": 0.017,
+  "50": 0.0288,
+  "75": 0.0485,
+  "100": 0.0963,
+  "150": 0.9976
+ },
+ "reading": "non-rejection; the test detects only large excesses (see the power tables); not a proof of no excess",
+ "lambda_for_power_0.8": 5.0
+}

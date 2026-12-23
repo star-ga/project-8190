@@ -1,0 +1,88 @@
+{
+ "replicates": 10000,
+ "rounds": 10,
+ "seed": 20261219,
+ "mode": "independent_from_observed",
+ "mean_accepted_swaps_per_replicate": 59046.4851,
+ "edges": 193007,
+ "repro_200_equals_v825": true,
+ "min_possible_p_two_sided": 0.00019998000199980003,
+ "tests": {
+  "anc_A": {
+   "observed": 15615,
+   "null_median": 10.0,
+   "null_q1_q3": [
+    5.0,
+    18.0
+   ],
+   "null_max": 23297,
+   "k_null_ge_obs": 11,
+   "frac_null_ge": 0.0011,
+   "cp95_frac_null_ge": [
+    0.000549239884692365,
+    0.0019673494805419003
+   ],
+   "p_ge": 0.0011998800119988001,
+   "p_two_sided": 0.0023997600239976003,
+   "v825_200_p_two_sided": 0.009950248756218905,
+   "v825_200_frac_null_ge": 0.0
+  },
+  "anc_B": {
+   "observed": 50930,
+   "null_median": 22.0,
+   "null_q1_q3": [
+    12.0,
+    45.0
+   ],
+   "null_max": 56983,
+   "k_null_ge_obs": 7,
+   "frac_null_ge": 0.0007,
+   "cp95_frac_null_ge": [
+    0.00028148114574279455,
+    0.0014417323091497692
+   ],
+   "p_ge": 0.0007999200079992001,
+   "p_two_sided": 0.0015998400159984002,
+   "v825_200_p_two_sided": 0.009950248756218905,
+   "v825_200_frac_null_ge": 0.0
+  },
+  "cbanc_B": {
+   "observed": 11760,
+   "null_median": 1.0,
+   "null_q1_q3": [
+    1.0,
+    3.0
+   ],
+   "null_max": 21297,
+   "k_null_ge_obs": 148,
+   "frac_null_ge": 0.0148,
+   "cp95_frac_null_ge": [
+    0.012525433738612188,
+    0.017363164286105903
+   ],
+   "p_ge": 0.014898510148985102,
+   "p_two_sided": 0.029797020297970205,
+   "v825_200_p_two_sided": 0.05970149253731343,
+   "v825_200_frac_null_ge": 0.025
+  },
+  "shared_AB": {
+   "observed": 15605,
+   "null_median": 0.0,
+   "null_q1_q3": [
+    0.0,
+    0.0
+   ],
+   "null_max": 12590,
+   "k_null_ge_obs": 0,
+   "frac_null_ge": 0.0,
+   "cp95_frac_null_ge": [
+    0.0,
+    0.0003688199146187622
+   ],
+   "p_ge": 9.999000099990002e-05,
+   "p_two_sided": 0.00019998000199980003,
+   "v825_200_p_two_sided": 0.009950248756218905,
+   "v825_200_frac_null_ge": 0.0
+  }
+ }
+}

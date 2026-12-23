@@ -1,0 +1,20 @@
+{
+ "combined_distinct_tx_records": 2124780,
+ "difference": 5001,
+ "difference_by_year_outside_2009_2011": {
+  "2012": 5001
+ },
+ "outside_blocks": {
+  "count": 153,
+  "height_max": 160189,
+  "height_min": 160037,
+  "source_height_range_files": {
+   "00160037-00160189": 153
+  },
+  "ts_max_utc": "2012-01-01T23:59:28+00:00",
+  "ts_min_utc": "2012-01-01T00:00:01+00:00",
+  "tx_in_those_blocks": 5001
+ },
+ "pre_2009_blocks": 0,
+ "sum_of_2009_2010_2011_year_totals": 2119779
+}

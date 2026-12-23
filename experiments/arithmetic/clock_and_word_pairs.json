@@ -1,0 +1,227 @@
+{
+ "totals": {
+  "THE": 33,
+  "TIMES": 66,
+  "CHANCELLOR": 91,
+  "ON": 29,
+  "BRINK": 54,
+  "OF": 21,
+  "SECOND": 60,
+  "BAILOUT": 80,
+  "FOR": 39,
+  "BANKS": 47,
+  "ALISTAIR": 89,
+  "DARLING": 65,
+  "SATOSHI": 91,
+  "NAKAMOTO": 90,
+  "BITCOIN": 72
+ },
+ "remainder_8190": 365,
+ "remainder_5915": 365,
+ "seconds_after_name_rule": 11,
+ "seconds_after_both_rules": [
+  1231006505
+ ],
+ "word_pairs": 105,
+ "word_pairs_leaving_365": 26,
+ "passing_pairs": [
+  {
+   "pair": [
+    "CHANCELLOR",
+    "BRINK"
+   ],
+   "modulus": 4914
+  },
+  {
+   "pair": [
+    "CHANCELLOR",
+    "SECOND"
+   ],
+   "modulus": 5460
+  },
+  {
+   "pair": [
+    "CHANCELLOR",
+    "FOR"
+   ],
+   "modulus": 3549
+  },
+  {
+   "pair": [
+    "CHANCELLOR",
+    "BANKS"
+   ],
+   "modulus": 4277
+  },
+  {
+   "pair": [
+    "CHANCELLOR",
+    "DARLING"
+   ],
+   "modulus": 5915
+  },
+  {
+   "pair": [
+    "CHANCELLOR",
+    "NAKAMOTO"
+   ],
+   "modulus": 8190
+  },
+  {
+   "pair": [
+    "BRINK",
+    "BANKS"
+   ],
+   "modulus": 2538
+  },
+  {
+   "pair": [
+    "BRINK",
+    "DARLING"
+   ],
+   "modulus": 3510
+  },
+  {
+   "pair": [
+    "BRINK",
+    "SATOSHI"
+   ],
+   "modulus": 4914
+  },
+  {
+   "pair": [
+    "OF",
+    "SECOND"
+   ],
+   "modulus": 1260
+  },
+  {
+   "pair": [
+    "OF",
+    "FOR"
+   ],
+   "modulus": 819
+  },
+  {
+   "pair": [
+    "OF",
+    "BANKS"
+   ],
+   "modulus": 987
+  },
+  {
+   "pair": [
+    "OF",
+    "DARLING"
+   ],
+   "modulus": 1365
+  },
+  {
+   "pair": [
+    "OF",
+    "NAKAMOTO"
+   ],
+   "modulus": 1890
+  },
+  {
+   "pair": [
+    "SECOND",
+    "FOR"
+   ],
+   "modulus": 2340
+  },
+  {
+   "pair": [
+    "SECOND",
+    "BANKS"
+   ],
+   "modulus": 2820
+  },
+  {
+   "pair": [
+    "SECOND",
+    "SATOSHI"
+   ],
+   "modulus": 5460
+  },
+  {
+   "pair": [
+    "FOR",
+    "BANKS"
+   ],
+   "modulus": 1833
+  },
+  {
+   "pair": [
+    "FOR",
+    "DARLING"
+   ],
+   "modulus": 2535
+  },
+  {
+   "pair": [
+    "FOR",
+    "SATOSHI"
+   ],
+   "modulus": 3549
+  },
+  {
+   "pair": [
+    "FOR",
+    "NAKAMOTO"
+   ],
+   "modulus": 3510
+  },
+  {
+   "pair": [
+    "BANKS",
+    "DARLING"
+   ],
+   "modulus": 3055
+  },
+  {
+   "pair": [
+    "BANKS",
+    "SATOSHI"
+   ],
+   "modulus": 4277
+  },
+  {
+   "pair": [
+    "BANKS",
+    "NAKAMOTO"
+   ],
+   "modulus": 4230
+  },
+  {
+   "pair": [
+    "DARLING",
+    "SATOSHI"
+   ],
+   "modulus": 5915
+  },
+  {
+   "pair": [
+    "SATOSHI",
+    "NAKAMOTO"
+   ],
+   "modulus": 8190
+  }
+ ],
+ "seconds_left_with_CHANCELLOR_and": {
+  "BRINK": 3,
+  "SECOND": 6,
+  "FOR": 1,
+  "BANKS": 1,
+  "DARLING": 1,
+  "NAKAMOTO": 11
+ },
+ "random_timestamps": {
+  "tested": 20000,
+  "own_second_kept": 20000,
+  "matching_seconds_in_day": {
+   "10": 8615,
+   "11": 11385
+  }
+ }
+}

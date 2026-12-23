@@ -1,0 +1,36 @@
+{
+ "grid_after_1243": [
+  "IAMHITS",
+  "VAMRUHL",
+  "RSMAEZV",
+  "MSYRYGG"
+ ],
+ "column_orders": 5040,
+ "orders": {
+  "IAMHIST": [
+   [
+    "1243576",
+    "VAMRULH"
+   ],
+   [
+    "5243176",
+    "UAMRVLH"
+   ]
+  ],
+  "VARMULH": [
+   [
+    "1234576",
+    "IAHMIST"
+   ]
+  ],
+  "IAMMRUHL_path": [
+   "1243567",
+   "7653421"
+  ]
+ },
+ "paths_8_cells_edges": 9368,
+ "paths_8_cells_with_diagonals": 1275624,
+ "IAMMRUHL_paths_edges": 1,
+ "IAMMRUHL_paths_with_diagonals": 7,
+ "staircase_paths_from_top_left": 63
+}

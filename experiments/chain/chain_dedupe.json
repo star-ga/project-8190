@@ -1,0 +1,251 @@
+{
+ "bip30_duplicate_txids": [
+  {
+   "locations_height_index": [
+    [
+     91812,
+     0
+    ],
+    [
+     91842,
+     0
+    ]
+   ],
+   "txid": "d5d27987d2a3dfc724e359870c6644b40e497bdc0589a033220fe15429d88599"
+  },
+  {
+   "locations_height_index": [
+    [
+     91722,
+     0
+    ],
+    [
+     91880,
+     0
+    ]
+   ],
+   "txid": "e3bf3d07d4b0375638d5f1db5255fe07ba2c4cb067cd81b84ee974b6585fb468"
+  }
+ ],
+ "bip30_known_heights": [
+  91722,
+  91812,
+  91842,
+  91880
+ ],
+ "block_records_read": 160190,
+ "distinct_block_hashes": 160190,
+ "distinct_tx_records_block_hash_index": 2124780,
+ "distinct_txids": 2124778,
+ "distinct_txids_after_collapsing_bip30": 2124778,
+ "duplicate_block_records": 0,
+ "duplicate_tx_records": 0,
+ "duplicate_txid_records_kept_as_real_chain_records": 2,
+ "file_pair_count": 1089,
+ "height_range_overlaps_between_raw_files": [
+  {
+   "a": [
+    24592,
+    24671
+   ],
+   "b": [
+    24669,
+    24747
+   ],
+   "kind": "blocks"
+  },
+  {
+   "a": [
+    32490,
+    32622
+   ],
+   "b": [
+    32621,
+    32747
+   ],
+   "kind": "blocks"
+  },
+  {
+   "a": [
+    60616,
+    60788
+   ],
+   "b": [
+    60787,
+    60948
+   ],
+   "kind": "blocks"
+  },
+  {
+   "a": [
+    63562,
+    63773
+   ],
+   "b": [
+    63772,
+    63939
+   ],
+   "kind": "blocks"
+  },
+  {
+   "a": [
+    64318,
+    64499
+   ],
+   "b": [
+    64496,
+    64665
+   ],
+   "kind": "blocks"
+  },
+  {
+   "a": [
+    67478,
+    68103
+   ],
+   "b": [
+    68101,
+    68606
+   ],
+   "kind": "blocks"
+  },
+  {
+   "a": [
+    97410,
+    97581
+   ],
+   "b": [
+    97578,
+    97776
+   ],
+   "kind": "blocks"
+  },
+  {
+   "a": [
+    98620,
+    98815
+   ],
+   "b": [
+    98807,
+    98972
+   ],
+   "kind": "blocks"
+  },
+  {
+   "a": [
+    152764,
+    152883
+   ],
+   "b": [
+    152878,
+    153025
+   ],
+   "kind": "blocks"
+  },
+  {
+   "a": [
+    24592,
+    24671
+   ],
+   "b": [
+    24669,
+    24747
+   ],
+   "kind": "tx"
+  },
+  {
+   "a": [
+    32490,
+    32622
+   ],
+   "b": [
+    32621,
+    32747
+   ],
+   "kind": "tx"
+  },
+  {
+   "a": [
+    60616,
+    60788
+   ],
+   "b": [
+    60787,
+    60948
+   ],
+   "kind": "tx"
+  },
+  {
+   "a": [
+    63562,
+    63773
+   ],
+   "b": [
+    63772,
+    63939
+   ],
+   "kind": "tx"
+  },
+  {
+   "a": [
+    64318,
+    64499
+   ],
+   "b": [
+    64496,
+    64665
+   ],
+   "kind": "tx"
+  },
+  {
+   "a": [
+    67478,
+    68103
+   ],
+   "b": [
+    68101,
+    68606
+   ],
+   "kind": "tx"
+  },
+  {
+   "a": [
+    97410,
+    97581
+   ],
+   "b": [
+    97578,
+    97776
+   ],
+   "kind": "tx"
+  },
+  {
+   "a": [
+    98620,
+    98815
+   ],
+   "b": [
+    98807,
+    98972
+   ],
+   "kind": "tx"
+  },
+  {
+   "a": [
+    152764,
+    152883
+   ],
+   "b": [
+    152878,
+    153025
+   ],
+   "kind": "tx"
+  }
+ ],
+ "heights_with_more_than_one_hash": [],
+ "same_range_in_more_than_one_file": [],
+ "tx_records_read": 2124780,
+ "txids_in_more_than_one_block_or_index": 2,
+ "unexpected_duplicate_txids": [],
+ "unpaired_height_ranges": []
+}

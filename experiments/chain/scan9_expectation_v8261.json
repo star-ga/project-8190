@@ -1,0 +1,53 @@
+{
+ "source": "scan9/results/scan9_2009_2011.json",
+ "bytes_2009_2011": 861918783,
+ "blocks_2009_2011": 160037,
+ "patterns": {
+  "P1_dec_ascii": {
+   "length": 7,
+   "observed_2009_2011": 0,
+   "expected_uniform_bytes": 1.194820022087928e-08
+  },
+  "P2_hex_ascii_lower": {
+   "length": 6,
+   "observed_2009_2011": 0,
+   "expected_uniform_bytes": 3.0593078221841097e-06
+  },
+  "P3_hex_ascii_upper": {
+   "length": 6,
+   "observed_2009_2011": 0,
+   "expected_uniform_bytes": 3.0593078221841097e-06
+  },
+  "P4_u24_be": {
+   "length": 3,
+   "observed_2009_2011": 30,
+   "expected_uniform_bytes": 51.35528498888016
+  },
+  "P5_u24_le": {
+   "length": 3,
+   "observed_2009_2011": 28,
+   "expected_uniform_bytes": 51.35528498888016
+  },
+  "P6_u32_be": {
+   "length": 4,
+   "observed_2009_2011": 0,
+   "expected_uniform_bytes": 0.20056932047009468
+  },
+  "P7_u32_le": {
+   "length": 4,
+   "observed_2009_2011": 1,
+   "expected_uniform_bytes": 0.20056932047009468
+  },
+  "P8_u64_be": {
+   "length": 8,
+   "observed_2009_2011": 0,
+   "expected_uniform_bytes": 4.666398148965578e-11
+  },
+  "P9_u64_le": {
+   "length": 8,
+   "observed_2009_2011": 1,
+   "expected_uniform_bytes": 4.666398148965578e-11
+  }
+ },
+ "note": "uniform-byte reference scale; block bytes are not uniform"
+}

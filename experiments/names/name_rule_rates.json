@@ -1,0 +1,30 @@
+{
+ "C1": {
+  "names": 23134,
+  "A1": 877,
+  "A1_percent": 3.791,
+  "A1_and_A3": 68,
+  "A1_and_A3_percent": 0.294
+ },
+ "C2": {
+  "names": 87323,
+  "A1": 2871,
+  "A1_percent": 3.288,
+  "A1_and_A3": 206,
+  "A1_and_A3_percent": 0.236
+ },
+ "C2_7_plus_8_letters": {
+  "names": 2973,
+  "A1": 43,
+  "A1_percent": 1.446,
+  "A1_and_A3": 5,
+  "A1_and_A3_percent": 0.168
+ },
+ "C3_synthetic": {
+  "names": 500000,
+  "A1": 11357,
+  "A1_percent": 2.271,
+  "A1_and_A3": 1433,
+  "A1_and_A3_percent": 0.287
+ }
+}

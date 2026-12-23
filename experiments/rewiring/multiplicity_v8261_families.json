@@ -1,0 +1,93 @@
+{
+ "label": "v8.26.1 family definitions (statistics MAJOR-4); multiplicity_v826.json is unchanged",
+ "rows_total": 515,
+ "validity_rows_dropped": 324,
+ "hypothesis_rows": 191,
+ "clone_groups": 20,
+ "rows_in_clone_groups": 64,
+ "largest_clone_groups": {
+  "code_pvalues.json B3 p=1.0": 8,
+  "code_pvalues.json B3 p=0.177777777778": 5,
+  "code_pvalues.json B3 p=0.166666666667": 5,
+  "code_pvalues.json B2 p=0.962962962963": 5,
+  "code_pvalues.json B2 p=0.222222222222": 4,
+  "code_pvalues.json B3 p=0.888888888889": 4,
+  "code_pvalues.json B3 p=0.791666666667": 4,
+  "code_pvalues.json B3 p=0.125": 3
+ },
+ "families": {
+  "F_primary": {
+   "family": "F_primary",
+   "n": 24,
+   "holm_lt_0.05_count": 2,
+   "bh_lt_0.05_count": 3,
+   "holm_lt_0.05": [
+    "G2 rewire frozen anc_B",
+    "G2 rewire frozen shared_AB"
+   ],
+   "min_p": 0.00019998000199980003,
+   "holm_floor_n_times_min_p": 0.0047995200479952005
+  },
+  "F_collapsed": {
+   "family": "F_collapsed",
+   "n": 147,
+   "holm_lt_0.05_count": 1,
+   "bh_lt_0.05_count": 1,
+   "holm_lt_0.05": [
+    "G2 rewire frozen shared_AB"
+   ],
+   "min_p": 0.00019998000199980003,
+   "holm_floor_n_times_min_p": 0.029397060293970604
+  },
+  "F_primary_two_looks": {
+   "family": "F_primary_two_looks",
+   "n": 24,
+   "holm_lt_0.05_count": 1,
+   "bh_lt_0.05_count": 3,
+   "holm_lt_0.05": [
+    "G2 rewire frozen shared_AB"
+   ],
+   "min_p": 0.00039996000399960006,
+   "holm_floor_n_times_min_p": 0.009599040095990401
+  }
+ },
+ "mc_p_floor_two_sided": 0.00019998000199980003,
+ "looks": [
+  {
+   "look": 1,
+   "edition": "v8.25",
+   "what": "v8.25 test registry, rewiring null 200 replicates",
+   "tests": 515,
+   "result": "Holm 0 of 24 primary, 0 of 191 hypothesis rows"
+  },
+  {
+   "look": 2,
+   "edition": "v8.26",
+   "what": "rewiring null raised to 10,000 replicates (P1, frozen before the run)",
+   "tests": 4,
+   "result": "see F_primary, F_primary_two_looks"
+  },
+  {
+   "look": 3,
+   "edition": "v8.23-v8.25",
+   "what": "2011 holdout with the v8.23 control list",
+   "tests": 2,
+   "result": "p_rank 0.6566 / 0.6571 (not in the v8.25 test registry)"
+  },
+  {
+   "look": 4,
+   "edition": "v8.26",
+   "what": "2011 holdout with the reconstructed v8.22 control list",
+   "tests": 2,
+   "result": "p_rank 0.6595 / 0.6601 (not in the v8.25 test registry)"
+  },
+  {
+   "look": "unknown",
+   "edition": "v8.7-v8.22",
+   "what": "post-hoc readings, rules and targets of earlier editions",
+   "tests": null,
+   "result": "number of looks unknown; no global correction possible"
+  }
+ ],
+ "reading": "v8.25 test registry only, not all hypotheses of the study; BH over clone rows is not a valid family"
+}
