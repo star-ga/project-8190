@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/star-ga/project-8190-one-second/actions/workflows/reproduce.yml"><img src="https://github.com/star-ga/project-8190-one-second/actions/workflows/reproduce.yml/badge.svg" alt="reproduce"></a>
+  <a href="https://github.com/star-ga/project-8190/actions/workflows/reproduce.yml"><img src="https://github.com/star-ga/project-8190/actions/workflows/reproduce.yml/badge.svg" alt="reproduce"></a>
 </p>
 
 Bitcoin's first block carries one second: 18:15:05 UTC, 3 January 2009. Exact arithmetic can tie the letters of the name
@@ -19,7 +19,7 @@ Paper v8.32, 22 December 2026. STARGA, Inc. Research preprint, **not peer review
 ## Run it
 
 ```bash
-git clone https://github.com/star-ga/project-8190-one-second && cd project-8190-one-second
+git clone https://github.com/star-ga/project-8190 && cd project-8190
 python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
 python3 reproduce.py
 ```
