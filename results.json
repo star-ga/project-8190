@@ -1,0 +1,810 @@
+{
+ "item5": {
+  "families": [
+   {
+    "family": "Alphabet numbering",
+    "choices": "A = 1 (totals), A = 0 (letter arithmetic), base-36 digits",
+    "size": 3,
+    "basis": "volume pp. 4, 7, 12"
+   },
+   {
+    "family": "Direction of letter arithmetic",
+    "choices": "subtract (name \u2212 key), Beaufort (key \u2212 name), add",
+    "size": 3,
+    "basis": "volume pp. 7\u20138"
+   },
+   {
+    "family": "Named keys",
+    "choices": "BITCOIN, SATOSHI, NAKAMOTO, NAKAMOT, zero, reversed name, BITCORN, 3 keys of an excluded lead",
+    "size": 10,
+    "basis": "volume pp. 7\u201312; project notes"
+   },
+   {
+    "family": "Name length convention",
+    "choices": "15 letters, 7 + 7 (drop final O), final O kept in surname for totals",
+    "size": 3,
+    "basis": "volume pp. 4, 7"
+   },
+   {
+    "family": "Matrix rows",
+    "choices": "4 rows from the 12 ordered differences of {0, S, N, B}",
+    "size": 495,
+    "basis": "counted here"
+   },
+   {
+    "family": "Common column orders",
+    "choices": "permutations of 7 columns",
+    "size": 5040,
+    "basis": "counted here"
+   },
+   {
+    "family": "Extra per-row swaps",
+    "choices": "one transposition inside one row (VARMULH)",
+    "size": 84,
+    "basis": "counted here"
+   },
+   {
+    "family": "Grid paths, orthogonal",
+    "choices": "self-avoiding 8-cell paths in the 4 \u00d7 7 grid",
+    "size": 9368,
+    "basis": "counted here"
+   },
+   {
+    "family": "Grid paths, with diagonals",
+    "choices": "self-avoiding 8-cell paths, 8 directions",
+    "size": 1275624,
+    "basis": "counted here"
+   },
+   {
+    "family": "Letter orderings (excluded lead)",
+    "choices": "distinct orderings of the matrix letters",
+    "size": 1837916815030103808000000,
+    "basis": "counted here"
+   },
+   {
+    "family": "Segment readings (excluded lead)",
+    "choices": "59 cuts \u00d7 (as is, 25 shifts, free key)",
+    "size": 59,
+    "basis": "counted here"
+   },
+   {
+    "family": "Free second key, 5 letters",
+    "choices": "any 5-letter key",
+    "size": 11881376,
+    "basis": "counted here"
+   },
+   {
+    "family": "Digit selections of 8190",
+    "choices": "date reading, OpenSSL 0.9.8 reading, 1 read as I or l",
+    "size": 4,
+    "basis": "project notes 21 Dec"
+   },
+   {
+    "family": "Mirror operations",
+    "choices": "reverse, then add or subtract",
+    "size": 2,
+    "basis": "volume p. 12"
+   },
+   {
+    "family": "Digit orders of 8190",
+    "choices": "distinct orders of the four digits",
+    "size": 24,
+    "basis": "counted here"
+   },
+   {
+    "family": "Date readings of those orders",
+    "choices": "D/M/YY and M/D/YY, one-digit day and month",
+    "size": 24,
+    "basis": "counted here"
+   },
+   {
+    "family": "Second moduli",
+    "choices": "headline words and officeholder (CHANCELLOR, DARLING) and products",
+    "size": 4,
+    "basis": "volume pp. 5\u20136: 8,190; 5,915; 106,470; 212,940"
+   },
+   {
+    "family": "Digit rule for 2354411",
+    "choices": "multiplier from a row letter, modulus, concatenation",
+    "size": 650,
+    "basis": "lower bound; volume p. 13"
+   },
+   {
+    "family": "Byte patterns of 0x23ECEB",
+    "choices": "9 formats (ASCII decimal, hex upper/lower, 24/32/64-bit, both byte orders)",
+    "size": 9,
+    "basis": "volume v8.26.1 \u00a73.3"
+   },
+   {
+    "family": "Byte orders",
+    "choices": "big-endian and little-endian",
+    "size": 2,
+    "basis": "volume p. 13; item 4"
+   },
+   {
+    "family": "Chain windows",
+    "choices": "2009, 2010, 2011 (holdout)",
+    "size": 3,
+    "basis": "volume p. 17"
+   },
+   {
+    "family": "Word lists",
+    "choices": "american-english, WordNet 3.0, GCIDE 0.48, W10k, W20k, census names",
+    "size": 6,
+    "basis": "archive registers; item 1"
+   },
+   {
+    "family": "HITS configurations",
+    "choices": "serialized/display, two rotations each",
+    "size": 4,
+    "basis": "volume v8.26.1 Table 5"
+   },
+   {
+    "family": "Code stylometry configurations",
+    "choices": "configurations examined",
+    "size": 36,
+    "basis": "volume p. 19"
+   },
+   {
+    "family": "v8.8 reading tests",
+    "choices": "STAIR/RING, API|SHA, AEVZ, EYE, KEY, MATT and others",
+    "size": 16,
+    "basis": "archive v8.8 register"
+   }
+  ],
+  "dates": {
+   "distinct_orders": 24,
+   "date_readings": 24,
+   "readings_in_2000s": [
+    [
+     "1809",
+     "DMYY",
+     "1/8/09"
+    ],
+    [
+     "1809",
+     "MDYY",
+     "8/1/09"
+    ],
+    [
+     "1908",
+     "DMYY",
+     "1/9/08"
+    ],
+    [
+     "1908",
+     "MDYY",
+     "9/1/08"
+    ],
+    [
+     "8109",
+     "DMYY",
+     "8/1/09"
+    ],
+    [
+     "8109",
+     "MDYY",
+     "1/8/09"
+    ],
+    [
+     "8901",
+     "DMYY",
+     "8/9/01"
+    ],
+    [
+     "8901",
+     "MDYY",
+     "9/8/01"
+    ],
+    [
+     "9108",
+     "DMYY",
+     "9/1/08"
+    ],
+    [
+     "9108",
+     "MDYY",
+     "1/9/08"
+    ],
+    [
+     "9801",
+     "DMYY",
+     "9/8/01"
+    ],
+    [
+     "9801",
+     "MDYY",
+     "8/9/01"
+    ]
+   ]
+  },
+  "log10_product_all_families": 66.9,
+  "note": "Families overlap and were not all combined; the product only shows the order of size."
+ },
+ "leads": {
+  "leads": [
+   {
+    "lead": "Name totals 91 and 90",
+    "date": "v0.2 (undated)",
+    "operation": "A = 1 sums of SATOSHI and NAKAMOTO",
+    "control": "direct check",
+    "result": "91 \u00d7 90 = 8,190",
+    "status": "holds as arithmetic"
+   },
+   {
+    "lead": "Genesis remainder 365",
+    "date": "v0.2 (undated)",
+    "operation": "1,231,006,505 mod 8,190",
+    "control": "11 qualifying seconds that day",
+    "result": "remainder 365; 11 seconds pass",
+    "status": "holds as arithmetic"
+   },
+   {
+    "lead": "8190 \u2192 8109 \u2192 8 Jan 2009",
+    "date": "v0.2 (undated)",
+    "operation": "1243 digit swap, D/M/YY",
+    "control": "24 digit orders, 24 readings",
+    "result": "8 of 24 readings fall in 2008\u201309",
+    "status": "weakened"
+   },
+   {
+    "lead": "CHANCELLOR \u00d7 DARLING = 5,915",
+    "date": "v8.x (11\u201314 Dec)",
+    "operation": "second modulus from the headline",
+    "control": "lcm 106,470",
+    "result": "one joint second that day; 25 in January",
+    "status": "weakened"
+   },
+   {
+    "lead": "365 \u2192 360 \u2192 72 = BITCOIN",
+    "date": "v0.2 (undated)",
+    "operation": "(365 \u2212 5) / 5",
+    "control": "dependence check",
+    "result": "three steps reduce to one equality",
+    "status": "weakened"
+   },
+   {
+    "lead": "Remainder 365 mod 212,940",
+    "date": "v8.x",
+    "operation": "quotient 150,306 = 26 \u00d7 5,781",
+    "control": "same division",
+    "result": "not an independent fact",
+    "status": "superseded"
+   },
+   {
+    "lead": "RSAMEZV (S \u2212 BITCOIN)",
+    "date": "v0.2",
+    "operation": "Vigen\u00e8re subtraction, A = 0",
+    "control": "LE-1: 67.24% of name pairs give a phrase row",
+    "result": "reading is ordinary",
+    "status": "weakened"
+   },
+   {
+    "lead": "Base-36 semiprime",
+    "date": "v0.2",
+    "operation": "last 12 letters as base 36",
+    "control": "three end conventions",
+    "result": "only one convention gives a semiprime",
+    "status": "weakened"
+   },
+   {
+    "lead": "VARMUHL seen twice",
+    "date": "v0.2",
+    "operation": "N \u2212 S and K \u2212 F",
+    "control": "same seven subtractions",
+    "result": "one fact counted twice",
+    "status": "weakened"
+   },
+   {
+    "lead": "BNQKOYVF as code words",
+    "date": "v0.2",
+    "operation": "Beaufort tail",
+    "control": "none documented",
+    "result": "expansion never documented",
+    "status": "failed"
+   },
+   {
+    "lead": "R2 + R3 = R4",
+    "date": "v8.1\u20138.6 (11 Dec)",
+    "operation": "row identity",
+    "control": "all 17,576 triples",
+    "result": "holds for every input",
+    "status": "holds as arithmetic"
+   },
+   {
+    "lead": "Identity special to the name",
+    "date": "v8.8 (13 Dec)",
+    "operation": "H3",
+    "control": "10,000 random inputs",
+    "result": "holds for all inputs",
+    "status": "failed"
+   },
+   {
+    "lead": "IAMMRUHL path",
+    "date": "v8.x",
+    "operation": "orthogonal path, 8 cells",
+    "control": "9,368 possible 8-cell paths",
+    "result": "one path for this target; rule chosen after (H8)",
+    "status": "open"
+   },
+   {
+    "lead": "IAMHIST",
+    "date": "v8.x",
+    "operation": "column orders",
+    "control": "5,040 orders",
+    "result": "2 of 5,040; never with VARMULH",
+    "status": "weakened"
+   },
+   {
+    "lead": "100% shuffle control",
+    "date": "v8.23 (16 Dec)",
+    "operation": "letter shuffles",
+    "control": "invariance lemma",
+    "result": "p = 1 for every input",
+    "status": "withdrawn"
+   },
+   {
+    "lead": "Orbit permutation test",
+    "date": "v8.23",
+    "operation": "same-orbit test",
+    "control": "invariance lemma",
+    "result": "cannot say no",
+    "status": "withdrawn"
+   },
+   {
+    "lead": "Look-elsewhere LE-1",
+    "date": "v8.23 (16 Dec)",
+    "operation": "20,000 dictionary name pairs",
+    "control": "frozen protocol",
+    "result": "13,448 / 20,000 = 67.24% give a phrase row",
+    "status": "holds as arithmetic"
+   },
+   {
+    "lead": "Mirror sum RSA",
+    "date": "v0.2",
+    "operation": "name + reversed name",
+    "control": "symmetry",
+    "result": "palindrome forced by the rule",
+    "status": "weakened"
+   },
+   {
+    "lead": "2354411 from MSRYYGG",
+    "date": "v8.x",
+    "operation": "\u00d7 11 mod 13, concatenate",
+    "control": "lossy rule",
+    "result": "arithmetic exact; not unique",
+    "status": "holds as arithmetic"
+   },
+   {
+    "lead": "Toy RSA 2354411 = 101 \u00d7 23,311",
+    "date": "v8.x",
+    "operation": "factorization",
+    "control": "independent code (v8.28)",
+    "result": "exact",
+    "status": "holds as arithmetic"
+   },
+   {
+    "lead": "0x23ECEB distinctive on chain",
+    "date": "v8.16\u20138.24 (14\u201317 Dec)",
+    "operation": "3-byte scan, both orders",
+    "control": "10,000 random 24-bit patterns",
+    "result": "2009\u201310: modal; 2011 p_rank 0.6595",
+    "status": "failed"
+   },
+   {
+    "lead": "2011 holdout excess",
+    "date": "v8.22\u20138.26 (14\u201317 Dec)",
+    "operation": "frozen endpoint",
+    "control": "rejects only T \u2265 179",
+    "result": "T = 46, non-rejection",
+    "status": "failed"
+   },
+   {
+    "lead": "MULH / umulh",
+    "date": "v8.27 (17 Dec)",
+    "operation": "swap 6,7 (1243 on letters 4\u20137); no letter added",
+    "control": "OpenSSL 0.9.8h source",
+    "result": "real parallel (in umulh the U only means unsigned); no link to the name",
+    "status": "open"
+   },
+   {
+    "lead": "HITS + Merkle + RSA",
+    "date": "v8.22",
+    "operation": "naming rule",
+    "control": "2008 literature",
+    "result": "no joint naming rule found",
+    "status": "weakened"
+   },
+   {
+    "lead": "v8.8 readings (STAIR, API|SHA, AEVZ, EYE, KEY, MATT)",
+    "date": "v8.8 (13 Dec)",
+    "operation": "16 reading tests",
+    "control": "per-test controls",
+    "result": "all within control range",
+    "status": "failed"
+   },
+   {
+    "lead": "Matrix as reversible encryption",
+    "date": "v8.8",
+    "operation": "H13",
+    "control": "known-pair attack",
+    "result": "linear; one pair gives the key",
+    "status": "failed"
+   },
+   {
+    "lead": "January 2009 residues",
+    "date": "v8.8",
+    "operation": "H14",
+    "control": "Bonferroni",
+    "result": "min p 0.047; adjusted 0.37",
+    "status": "failed"
+   },
+   {
+    "lead": "Future block residues",
+    "date": "v8.8",
+    "operation": "H15",
+    "control": "height 982,089",
+    "result": "not run",
+    "status": "open"
+   },
+   {
+    "lead": "Genesis HITS leader",
+    "date": "v8.22",
+    "operation": "Merkle byte-graph HITS",
+    "control": "random roots",
+    "result": "26.031% vs 26.108%",
+    "status": "failed"
+   },
+   {
+    "lead": "v8.22 leader-structure reading",
+    "date": "v8.22",
+    "operation": "interpretation",
+    "control": "lane C",
+    "result": "replaced by the null result",
+    "status": "superseded"
+   },
+   {
+    "lead": "Ancestry of A and B unusual",
+    "date": "v8.16\u20138.25",
+    "operation": "graph audit",
+    "control": "matched controls M1/M2",
+    "result": "p 0.317 / 0.379 / 0.949",
+    "status": "failed"
+   },
+   {
+    "lead": "Rewiring null",
+    "date": "v8.26 (17 Dec)",
+    "operation": "10,000 rewired graphs",
+    "control": "structural null",
+    "result": "p 0.0024 (ancestors of A alone); p 0.0002 (ancestors shared by A and B); the random model is too simple (misfit); 200 of 10,000 runs repeated",
+    "status": "weakened"
+   },
+   {
+    "lead": "Holm '0 significant' (200 replicates)",
+    "date": "v8.25",
+    "operation": "multiplicity",
+    "control": "10,000 replicates",
+    "result": "replaced by 2 of 24 primary",
+    "status": "superseded"
+   },
+   {
+    "lead": "RPOW / PGP contain the target",
+    "date": "v8.23",
+    "operation": "archive scan",
+    "control": "positive control",
+    "result": "0 hits",
+    "status": "failed"
+   },
+   {
+    "lead": "Code style resembles RPOW",
+    "date": "v8.24\u20138.25",
+    "operation": "code stylometry",
+    "control": "15 projects, 36 configurations",
+    "result": "RPOW 11th of 14; p = 0.148",
+    "status": "failed"
+   },
+   {
+    "lead": "Prose closest to one person",
+    "date": "v8.24",
+    "operation": "character trigrams",
+    "control": "SW-2 validation",
+    "result": "rank 1/181 but method failed SW-2",
+    "status": "weakened"
+   },
+   {
+    "lead": "C21 effect",
+    "date": "v8.29-B (18 Dec)",
+    "operation": "alternative test",
+    "control": "exact ties",
+    "result": "effect gone after tie handling",
+    "status": "withdrawn"
+   },
+   {
+    "lead": "C17 calibration note",
+    "date": "v8.28",
+    "operation": "explanation",
+    "control": "float ties",
+    "result": "explanation withdrawn",
+    "status": "withdrawn"
+   },
+   {
+    "lead": "'Every encoding' wording",
+    "date": "v8.20\u20138.24",
+    "operation": "scan claim",
+    "control": "exact list of forms",
+    "result": "replaced by the searched-forms list",
+    "status": "superseded"
+   },
+   {
+    "lead": "Pre-Genesis sources contain the target",
+    "date": "v8.29-A (17 Dec)",
+    "operation": "frozen scans",
+    "control": "9 number forms, 9 substrings",
+    "result": "0 hits",
+    "status": "failed"
+   },
+   {
+    "lead": "Shared source lines carry readings",
+    "date": "v8.29-A",
+    "operation": "line shuffles",
+    "control": "2,000 trials",
+    "result": "1,997 / 2,000 and 2,000 / 2,000 also match",
+    "status": "failed"
+   },
+   {
+    "lead": "Eight-condition rule",
+    "date": "v8.27 (17 Dec)",
+    "operation": "shuffled triples",
+    "control": "rule fitted to input",
+    "result": "720 of 16,003,008,000",
+    "status": "weakened"
+   },
+   {
+    "lead": "Spend of the block-9 reward",
+    "date": "audit (undated)",
+    "operation": "follow outputs",
+    "control": "chain record",
+    "result": "40 BTC spent blk 181; 10 BTC blk 92,240",
+    "status": "holds as arithmetic"
+   },
+   {
+    "lead": "21 vs 23 November",
+    "date": "v8.24",
+    "operation": "calendar",
+    "control": "none",
+    "result": "hypothesis undefined",
+    "status": "open"
+   },
+   {
+    "lead": "e = 17 as a personal mark",
+    "date": "v8.22\u20138.27",
+    "operation": "PGP keys",
+    "control": "16 distinct keys",
+    "result": "15 of 16 use 17: a common choice of the era",
+    "status": "weakened"
+   },
+   {
+    "lead": "BITCORN \u2192 BSTOCKB",
+    "date": "21 Dec",
+    "operation": "AKAMOTO + edited key",
+    "control": "175 one-letter key edits",
+    "result": "only BITCORN gives a 5+ letter word; key edited after output",
+    "status": "weakened"
+   },
+   {
+    "lead": "I AM HIS TV ARM",
+    "date": "v8.9; 21 Dec",
+    "operation": "swaps 3\u21944, 6\u21947 on row 1",
+    "control": "same swaps on all rows",
+    "result": "breaks ARM; same family as IAMHIST",
+    "status": "weakened"
+   },
+   {
+    "lead": "8190 digits hold 0, 9, 8",
+    "date": "21 Dec",
+    "operation": "digit selection",
+    "control": "readme: OpenSSL v0.9.8h",
+    "result": "same 4 digits as the date reading; h unexplained",
+    "status": "weakened"
+   },
+   {
+    "lead": "0.9.8i / 0.9.8l (small letter L) readings",
+    "date": "21 Dec",
+    "operation": "1 read as capital I or as small letter L",
+    "control": "readme names 0.9.8h",
+    "result": "one letter off the documented version",
+    "status": "failed"
+   },
+   {
+    "lead": "RSM | AE | ZV",
+    "date": "21 Dec",
+    "operation": "first five / last five letters",
+    "control": "AEVZ reflection 3.7%",
+    "result": "exact letters; reading chosen after",
+    "status": "weakened"
+   },
+   {
+    "lead": "RSA off in the build",
+    "date": "21 Dec",
+    "operation": "0.1 readme lines 36\u201351",
+    "control": "plain build reason",
+    "result": "no-rsa configure, RSA stub; coincidence only",
+    "status": "holds as arithmetic"
+   },
+   {
+    "lead": "Base-36 semiprime as a key",
+    "date": "21 Dec",
+    "operation": "uses in 0.1 code",
+    "control": "0.1 source",
+    "result": "IRC nick uses Base58, not Base36",
+    "status": "failed"
+   },
+   {
+    "lead": "Rebuilt 0.1 exe timestamps",
+    "date": "21 Dec",
+    "operation": "mod 8,190 and 5,915",
+    "control": "365 rule",
+    "result": "780 and 2,145: rule fails (rebuild reported)",
+    "status": "failed"
+   },
+   {
+    "lead": "23ECEB and EBEC23 are one pattern",
+    "date": "15\u201319 Dec",
+    "operation": "byte reversal",
+    "control": "two-order scan",
+    "result": "same 3 bytes reversed; counted once per order",
+    "status": "holds as arithmetic"
+   },
+   {
+    "lead": "Common ancestor of A and B",
+    "date": "v8.22 (14 Dec)",
+    "operation": "graph distance",
+    "control": "matched controls",
+    "result": "verified locally: blk 82,132, 12 vs 13,310 hops",
+    "status": "weakened"
+   },
+   {
+    "lead": "VARMUHL / QKOYVF as code words",
+    "date": "22 Dec",
+    "operation": "one word per letter",
+    "control": "BIGNUM audit (reported)",
+    "result": "words chosen letter by letter; RSA and ECC share BN arithmetic",
+    "status": "weakened"
+   },
+   {
+    "lead": "ME as Merkle",
+    "date": "22 Dec",
+    "operation": "abbreviation reading of RSA\u00b7ME\u00b7ZV",
+    "control": "spelling check",
+    "result": "MERKLE cannot be spelled from the letters (no K)",
+    "status": "open"
+   },
+   {
+    "lead": "9 Feb 2140 end date",
+    "date": "v8.7.1; 21 Dec",
+    "operation": "212,940 split 21|29|40, inner swap",
+    "control": "600 s/block schedule",
+    "result": "year fits; the day needs 596.973 s/block; halving 33 does not close",
+    "status": "weakened"
+   },
+   {
+    "lead": "Mainnet alert key",
+    "date": "22 Dec",
+    "operation": "remainders, byte and vanity scans",
+    "control": "Genesis key, target bytes",
+    "result": "no 365, no target bytes, no vanity pattern",
+    "status": "failed"
+   },
+   {
+    "lead": "Blind spend audit of early rewards",
+    "date": "review, 22 Dec",
+    "operation": "mining-pattern sort, blind to spends",
+    "control": "7,932 other band rewards",
+    "result": "38 of 17,388 vs 1,673 of 7,932 spent by end 2010; association only",
+    "status": "open"
+   },
+   {
+    "lead": "Translation-source test",
+    "date": "project report, 22 Dec",
+    "operation": "2008-era translation tools, many languages",
+    "control": "none on native texts",
+    "result": "no language clearly supported; method and scores not on file",
+    "status": "open"
+   }
+  ],
+  "counts": {
+   "holds as arithmetic": 9,
+   "weakened": 20,
+   "failed": 17,
+   "withdrawn": 4,
+   "superseded": 4,
+   "open": 7
+  }
+ },
+ "item4": {
+  "tx_records": 218014,
+  "distinct_txids": 218012,
+  "unresolved_parent_refs": 0,
+  "max_height": 100409,
+  "A": {
+   "key": [
+    84201,
+    6
+   ],
+   "txid": "e5d2ec9b70f333b85127702b4c337aaecd9e422e6e22d072ea261e5df0e14a5a",
+   "input_hits": [
+    [
+     0,
+     "23eceb",
+     105
+    ]
+   ],
+   "output_hits": []
+  },
+  "B": {
+   "key": [
+    93091,
+    199
+   ],
+   "txid": "180fa54461f71b306df4631f36b48adce21f18fb83cfc74bedf2e12b42db829f",
+   "input_hits": [
+    [
+     0,
+     "ebec23",
+     60
+    ]
+   ],
+   "output_hits": []
+  },
+  "ancestry": {
+   "ancestors_A": 15615,
+   "ancestors_B": 50930,
+   "shared": 15605,
+   "coinbase_ancestors_A": 4781,
+   "coinbase_ancestors_B": 11760,
+   "shared_coinbase": 4781,
+   "descendants_A": 3,
+   "descendants_B": 1708,
+   "nearest_common_ancestor": {
+    "key": [
+     82132,
+     2
+    ],
+    "txid": "c704694721c5d5733972c99c167487bd870b50e2662bc5271504a8c01978211f",
+    "ts": 1285499872,
+    "dist_A": 12,
+    "dist_B": 13310
+   }
+  },
+  "downstream_B_F0": {
+   "shared_descendants": 7,
+   "meet": {
+    "key": [
+     96119,
+     1
+    ],
+    "txid": "26258bba4f69bd6b5d4a0e118f067f15d4c8ac8b58e1787e352c0e941de9fae9",
+    "ts": 1291700347,
+    "dist_F": 7,
+    "dist_B": 1418
+   },
+   "F_output0_first_spend_heights": [
+    92240
+   ],
+   "F_output1_first_spend_heights": [
+    181
+   ]
+  }
+ },
+ "item4_verdict": {
+  "Ancestors of A / B": true,
+  "Shared ancestors": true,
+  "Shared coinbase ancestors": true,
+  "Nearest common ancestor block": true,
+  "Hops to A / to B": true,
+  "B meets the 10 BTC branch at block": true,
+  "Hops from F / from B": true,
+  "Byte offsets in the input scripts": true,
+  "Block-170 outputs first spent": true
+ }
+}

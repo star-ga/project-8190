@@ -1,0 +1,75 @@
+{
+ "tx_records": 218014,
+ "distinct_txids": 218012,
+ "unresolved_parent_refs": 0,
+ "max_height": 100409,
+ "A": {
+  "key": [
+   84201,
+   6
+  ],
+  "txid": "e5d2ec9b70f333b85127702b4c337aaecd9e422e6e22d072ea261e5df0e14a5a",
+  "input_hits": [
+   [
+    0,
+    "23eceb",
+    105
+   ]
+  ],
+  "output_hits": []
+ },
+ "B": {
+  "key": [
+   93091,
+   199
+  ],
+  "txid": "180fa54461f71b306df4631f36b48adce21f18fb83cfc74bedf2e12b42db829f",
+  "input_hits": [
+   [
+    0,
+    "ebec23",
+    60
+   ]
+  ],
+  "output_hits": []
+ },
+ "ancestry": {
+  "ancestors_A": 15615,
+  "ancestors_B": 50930,
+  "shared": 15605,
+  "coinbase_ancestors_A": 4781,
+  "coinbase_ancestors_B": 11760,
+  "shared_coinbase": 4781,
+  "descendants_A": 3,
+  "descendants_B": 1708,
+  "nearest_common_ancestor": {
+   "key": [
+    82132,
+    2
+   ],
+   "txid": "c704694721c5d5733972c99c167487bd870b50e2662bc5271504a8c01978211f",
+   "ts": 1285499872,
+   "dist_A": 12,
+   "dist_B": 13310
+  }
+ },
+ "downstream_B_F0": {
+  "shared_descendants": 7,
+  "meet": {
+   "key": [
+    96119,
+    1
+   ],
+   "txid": "26258bba4f69bd6b5d4a0e118f067f15d4c8ac8b58e1787e352c0e941de9fae9",
+   "ts": 1291700347,
+   "dist_F": 7,
+   "dist_B": 1418
+  },
+  "F_output0_first_spend_heights": [
+   92240
+  ],
+  "F_output1_first_spend_heights": [
+   181
+  ]
+ }
+}
