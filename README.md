@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://star.ga/research/project-8190"><b>Interactive article</b></a> &nbsp;·&nbsp;
   <a href="Project-8190-v8.32.pdf"><b>Paper (PDF, 42 pages)</b></a> &nbsp;·&nbsp;
-  <a href="https://youtu.be/gTu4Bst94fs"><b>Film (1 h 05 min)</b></a> &nbsp;·&nbsp;
+  <a href="https://star.ga/research/project-8190"><b>Film (1 h 05 min)</b></a> &nbsp;·&nbsp;
   <a href="experiments/README.md"><b>Experiments</b></a>
 </p>
 
